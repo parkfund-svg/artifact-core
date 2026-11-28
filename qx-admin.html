@@ -13,6 +13,7 @@
   :root { --bg:#f5f6f8; --card:#fff; --line:#e2e5ea; --text:#1d2330; --sub:#6b7280; --brand:#2f6fde; --red:#d64545; --green:#1f9d63; --amber:#c98a12; --gray:#888; }
   @media (prefers-color-scheme: dark) { :root { --bg:#12151b; --card:#1b1f27; --line:#2b313c; --text:#e6e8ec; --sub:#9aa3b2; --brand:#6ea2ff; } }
   * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif; background:var(--bg); color:var(--text); font-size:14px; }
   header { display:flex; align-items:center; gap:12px; padding:10px 16px; background:var(--card); border-bottom:1px solid var(--line); flex-wrap:wrap; position:sticky; top:0; z-index:5; }
   header h1 { font-size:17px; margin:0; }
