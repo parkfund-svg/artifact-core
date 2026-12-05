@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>GHVIA | クオントレアX AI自動売買</title>
-  <meta name="description" content="戦略を言葉で説明するとAIがノードとして組み立て、バックテストで検証した後、無人で実行するAI自動売買プログラム、クオントレアX。">
+  <title>GHVIA | Quantrea-X AI自動売買</title>
+  <meta name="description" content="戦略を言葉で説明するとAIがノードとして組み立て、バックテストで検証した後に無人で実行するAI自動売買プログラムQuantrea-X。">
   <link rel="canonical" href="https://ghvia.com/ja/index.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/index.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/index.html" />
@@ -17,6 +17,7 @@
   <meta name="theme-color" content="#6fafc7" />
   <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
   <link rel="stylesheet" href="../css/site.css" />
+  <!-- 12-05 첫 화면 기둥 메뉴 미리보기 (참고: imweb Purevion 포트폴리오의 세로 기둥 메뉴) -->
   <style>
     .pillar-hero{position:relative;height:calc(100vh - 64px);min-height:560px;overflow:hidden;background:#000}
     .pillar-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease}
@@ -27,8 +28,8 @@
     .pillar-brand .k{letter-spacing:.2em;font-size:13px;color:var(--muted)}
     .pillar-brand h1{margin:10px 0 6px;font-size:clamp(28px,3.4vw,46px);line-height:1.2}
     .pillar-brand h1 em{font-style:normal;color:var(--accent)}
-    .pillar-brand p{margin:0;color:#cfd6e0;word-break:keep-all}
-    .pillar-hero,.pillar-hero *{word-break:keep-all}
+    .pillar-brand p{margin:0;color:#cfd6e0;word-break:normal}
+    .pillar-hero,.pillar-hero *{word-break:normal}
     .pillars{position:absolute;z-index:2;inset:0;display:flex}
     .pillar{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;color:#fff;
       border-left:1px solid rgba(255,255,255,.14);transition:flex .5s ease,background .5s ease;padding:0 10px;text-align:center}
@@ -65,14 +66,15 @@
     </a>
     <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
     <nav class="menu" id="mainMenu" aria-label="main menu">
-      <a href="about.html" onclick="closeMenu()">クオントレアXとは</a>
+      <a href="about.html" onclick="closeMenu()">Quantrea-Xとは</a>
       <a href="features.html" onclick="closeMenu()">機能</a>
+      <a href="replay.html" onclick="closeMenu()">リプレイ</a>
       <a href="videos.html" onclick="closeMenu()">動画</a>
       <a href="history.html" onclick="closeMenu()">沿革・目標</a>
       <a href="pricing.html" onclick="closeMenu()">料金</a>
       <a href="company.html" onclick="closeMenu()">会社概要</a>
       <a href="contact.html" onclick="closeMenu()">お問い合わせ</a>
-      <div class="lang-switch"><a href="../index.html">KO</a><a href="../en/index.html">EN</a><a href="index.html" class="active">日本語</a><a href="../zh/index.html">中文</a></div>
+      <div class="lang-switch"><a href="../index.html">KO</a><a href="../en/index.html">EN</a><a href="../zh/index.html">中文</a><a href="index.html" class="active">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -87,22 +89,25 @@
   </div>
   <nav class="pillars" aria-label="クイックリンク">
     <a class="pillar" href="company.html" data-video="../assets/video/hero-company.mp4" style="--poster:url(../assets/video/hero-company-poster.jpg)">
-      <span class="en">ABOUT</span><span class="ko">会社概要</span><span class="desc">GHVIAの概要と経営理念</span><span class="go">詳しく見る →</span>
+      <span class="en">ABOUT</span><span class="ko">会社概要</span><span class="desc">GHVIAの事業と経営理念</span><span class="go">詳しく見る →</span>
     </a>
     <a class="pillar" href="about.html" data-video="../assets/video/hero-about.mp4" style="--poster:url(../assets/video/hero-about-poster.jpg)">
-      <span class="en">QUANTREA-X</span><span class="ko">クオントレアXとは</span><span class="desc">株式・先物・オプション・仮想通貨をひとつのプログラムで、言葉でつくるAI自動売買</span><span class="go">詳しく見る →</span>
+      <span class="en">QUANTREA-X</span><span class="ko">Quantrea-X</span><span class="desc">株式・先物・オプション・仮想通貨をひとつのプログラムで、言葉でつくるAI自動売買</span><span class="go">詳しく見る →</span>
+    </a>
+    <a class="pillar" href="replay.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/replay/05_replay.jpg)">
+      <span class="en">REPLAY</span><span class="ko">リプレイ · 戦略研究</span><span class="desc">過去の相場を再生して、自分の戦略を検証・練習</span><span class="go">詳しく見る →</span>
     </a>
     <a class="pillar" href="features.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/video/hero-features-poster.jpg)">
-      <span class="en">FEATURES</span><span class="ko">主な機能</span><span class="desc">戦略ビルダー・売買ライン・予測ローソク足・AIボット</span><span class="go">詳しく見る →</span>
+      <span class="en">FEATURES</span><span class="ko">主な機能</span><span class="desc">戦略ビルダー · 売買ライン · 予測ローソク足 · AIボット</span><span class="go">詳しく見る →</span>
     </a>
     <a class="pillar" href="videos.html" data-video="../assets/video/hero-videos.mp4" style="--poster:url(../assets/video/hero-videos-poster.jpg)">
-      <span class="en">VIDEOS</span><span class="ko">動画</span><span class="desc">機能紹介動画 + 実際の売買映像</span><span class="go">詳しく見る →</span>
+      <span class="en">VIDEOS</span><span class="ko">動画</span><span class="desc">機能紹介と実際の売買画面</span><span class="go">詳しく見る →</span>
     </a>
     <a class="pillar" href="pricing.html" data-video="../assets/video/hero-pricing.mp4" style="--poster:url(../assets/video/hero-pricing-poster.jpg)">
-      <span class="en">PRICING</span><span class="ko">料金</span><span class="desc">個人向けサブスクリプション・法人向けライセンス</span><span class="go">詳しく見る →</span>
+      <span class="en">PRICING</span><span class="ko">料金</span><span class="desc">個人向けサブスクリプション · 法人向けライセンス</span><span class="go">詳しく見る →</span>
     </a>
     <a class="pillar" href="contact.html" data-video="../assets/video/hero-contact.mp4" style="--poster:url(../assets/video/hero-contact-poster.jpg)">
-      <span class="en">CONTACT</span><span class="ko">お問い合わせ</span><span class="desc">ご相談・ご意見</span><span class="go">詳しく見る →</span>
+      <span class="en">CONTACT</span><span class="ko">お問い合わせ</span><span class="desc">ご相談 · ご意見</span><span class="go">詳しく見る →</span>
     </a>
   </nav>
   <div class="pillar-cta">
@@ -110,21 +115,38 @@
   </div>
 </section>
 
+<section class="section" style="text-align:center">
+  <div class="container">
+    <p class="section-desc" style="max-width:760px;margin-left:auto;margin-right:auto">株式から先物、仮想通貨まで多様な金融資産をひとつのシステムで管理し、シンプルな条件式の自動売買から、AIが市場とデータを分析して判断する自動売買までサポートします。</p>
+
+    <p class="highlight" style="margin-top:32px">Trade Smarter. Automate Everything.</p>
+    <p style="font-weight:700">Quantrea-Xが、あなたの売買を新たな次元へつなぎます。</p>
+
+    <div class="proof-clip" style="max-width:960px;margin:40px auto 0;text-align:left">
+      <img src="../assets/features/product-preview.jpg" alt="Quantrea-X戦略ビルダー画面プレビュー" loading="lazy" />
+      <div class="proof-caption">ノード型戦略ビルダー画面 — 条件をつなぐだけで戦略が完成します。</div>
+    </div>
+  </div>
+</section>
+
+
+
 <footer>
   <div class="container">
     <div class="biz-info">
       <div><strong>GHVIA</strong> · 自動売買プログラム Quantrea-X</div>
-      <div>商号 The Class Investment Co., Ltd. (GHVIA) · 代表 パク・ギュヒョン · 事業者登録番号 243-88-02831</div>
-      <div>住所 大韓民国ソウル特別市衿川区デジタル路9キル46、2階210号（E&amp;C Dream Tower 7）</div>
-      <div>TEL +82-2-522-1060 · 携帯 +82-10-3270-6273 · FAX +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>商号 株式会社ザ・クラスインベストメント（GHVIA）· 代表 Park Gyuhyun · 事業者登録番号 243-88-02831</div>
+      <div>住所 韓国ソウル特別市衿川区デジタル路9ギル46、2階210号（E&amp;C Dream Tower 7次）</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
-    <div class="meta">プライバシーポリシー・利用規約</div>
+    <div class="meta">個人情報保護方針 · 利用規約</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
-
 <script>
 // 기둥에 마우스를 올리면 그 페이지 영상으로 천천히 바꾼다(그때만 받음). 폰(820px 이하)에서는 영상 대신 포스터 사진.
 (function(){
@@ -148,6 +170,7 @@
   document.querySelector('.pillars').addEventListener('mouseleave',function(){if(!mq.matches)show(home)});
 })();
 </script>
+
 
 </body>
 </html>

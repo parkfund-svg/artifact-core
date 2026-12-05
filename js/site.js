@@ -2,6 +2,25 @@
 const WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbwb1zjFQBFR7EAsFNgOUyIIcKMcP9aW8bbln6agOovTaagpiqZwe593HHFljGBehj1e/exec';
 const ADMIN_EMAIL = 'parkfund@naver.com';
 
+// 2026-12-05: 영어·중국어·일본어 페이지용 짧은 문구 번역(로그인 버튼·문의 양식). 로그인·가입 화면은 한국어만 있음.
+const PAGE_LANG = (document.documentElement.lang || 'ko').slice(0, 2);
+const ROOT_PREFIX = PAGE_LANG === 'ko' ? '' : '../';
+const I18N = {
+  en: { '로그인': 'Log in', '회원가입': 'Sign up', '로그아웃': 'Log out', '회원': 'Member', '님': '',
+        '전송 중...': 'Sending...', '접수 완료: 관리자 이메일로 전송됨': 'Received — we will get back to you soon.',
+        '웹훅 미설정: 로컬에만 저장되었습니다.': 'Could not send. Please email parkfund@naver.com.',
+        '웹훅 전송 실패: ': 'Could not send: ', ' (로컬에만 저장됨)': ' — please email parkfund@naver.com.' },
+  zh: { '로그인': '登录', '회원가입': '注册', '로그아웃': '退出', '회원': '会员', '님': '',
+        '전송 중...': '发送中...', '접수 완료: 관리자 이메일로 전송됨': '已收到，我们会尽快回复您。',
+        '웹훅 미설정: 로컬에만 저장되었습니다.': '发送失败，请发邮件至 parkfund@naver.com。',
+        '웹훅 전송 실패: ': '发送失败：', ' (로컬에만 저장됨)': '，请发邮件至 parkfund@naver.com。' },
+  ja: { '로그인': 'ログイン', '회원가입': '会員登録', '로그아웃': 'ログアウト', '회원': '会員', '님': '様',
+        '전송 중...': '送信中...', '접수 완료: 관리자 이메일로 전송됨': '受け付けました。折り返しご連絡します。',
+        '웹훅 미설정: 로컬에만 저장되었습니다.': '送信できませんでした。parkfund@naver.com までメールでご連絡ください。',
+        '웹훅 전송 실패: ': '送信できませんでした：', ' (로컬에만 저장됨)': '。parkfund@naver.com までメールでご連絡ください。' },
+};
+function t(ko) { const d = I18N[PAGE_LANG]; return d && ko in d ? d[ko] : ko; }
+
 function toggleMenu() {
   const menu = document.getElementById('mainMenu');
   if (menu) menu.classList.toggle('show');
@@ -17,7 +36,7 @@ async function handleSubmit(e) {
   e.preventDefault();
   const form = e.target;
   const status = document.getElementById('submit-status');
-  status.textContent = '전송 중...';
+  status.textContent = t('전송 중...');
 
   const interests = Array.from(form.querySelectorAll('input[name="interest"]:checked')).map(cb => cb.value);
   const payload = {
@@ -31,7 +50,7 @@ async function handleSubmit(e) {
   };
 
   if (!WEBHOOK_URL || WEBHOOK_URL.includes('YOUR_APPS_SCRIPT_WEBAPP_URL')) {
-    status.textContent = '웹훅 미설정: 로컬에만 저장되었습니다.';
+    status.textContent = t('웹훅 미설정: 로컬에만 저장되었습니다.');
   } else {
     try {
       const res = await fetch(WEBHOOK_URL, {
@@ -40,9 +59,9 @@ async function handleSubmit(e) {
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error('웹훅 전송 실패');
-      status.textContent = '접수 완료: 관리자 이메일로 전송됨';
+      status.textContent = t('접수 완료: 관리자 이메일로 전송됨');
     } catch (err) {
-      status.textContent = '웹훅 전송 실패: ' + err.message + ' (로컬에만 저장됨)';
+      status.textContent = t('웹훅 전송 실패: ') + err.message + t(' (로컬에만 저장됨)');
     }
   }
 
@@ -431,15 +450,15 @@ function renderAuthWidget(user) {
     menu.appendChild(widget);
   }
   if (user) {
-    const name = user.displayName || (user.email ? user.email.split('@')[0] : '회원');
+    const name = user.displayName || (user.email ? user.email.split('@')[0] : t('회원'));
     widget.innerHTML = `
-      <a href="account.html" class="auth-user">${name}님</a>
-      <button class="auth-logout" onclick="authLogout()">로그아웃</button>
+      <a href="${ROOT_PREFIX}account.html" class="auth-user">${name}${t('님')}</a>
+      <button class="auth-logout" onclick="authLogout()">${t('로그아웃')}</button>
     `;
   } else {
     widget.innerHTML = `
-      <a href="login.html" class="auth-link">로그인</a>
-      <a href="signup.html" class="btn btn-primary auth-signup-btn">회원가입</a>
+      <a href="${ROOT_PREFIX}login.html" class="auth-link">${t('로그인')}</a>
+      <a href="${ROOT_PREFIX}signup.html" class="btn btn-primary auth-signup-btn">${t('회원가입')}</a>
     `;
   }
 }

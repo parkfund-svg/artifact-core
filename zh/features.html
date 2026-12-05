@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>核心功能 | Quantrea-X</title>
-  <meta name="description" content="基于节点的策略构建器、图表交易线、AI预测K线、AI机器人自动交易等Quantrea-X核心功能。">
+  <meta name="description" content="Quantrea-X核心功能：节点式策略构建器、图表交易线、AI预测K线、AI机器人自动交易等。">
   <link rel="canonical" href="https://ghvia.com/zh/features.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/features.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/features.html" />
@@ -31,12 +31,13 @@
     <nav class="menu" id="mainMenu" aria-label="main menu">
       <a href="about.html" onclick="closeMenu()">关于Quantrea-X</a>
       <a href="features.html" class="active" onclick="closeMenu()">功能</a>
+      <a href="replay.html" onclick="closeMenu()">回放</a>
       <a href="videos.html" onclick="closeMenu()">视频</a>
-      <a href="history.html" onclick="closeMenu()">发展历程与目标</a>
+      <a href="history.html" onclick="closeMenu()">发展历程·目标</a>
       <a href="pricing.html" onclick="closeMenu()">价格</a>
       <a href="company.html" onclick="closeMenu()">公司简介</a>
       <a href="contact.html" onclick="closeMenu()">联系我们</a>
-      <div class="lang-switch"><a href="../features.html">KO</a><a href="../en/features.html">EN</a><a href="../ja/features.html">日本語</a><a href="features.html" class="active">中文</a></div>
+      <div class="lang-switch"><a href="../features.html">KO</a><a href="../en/features.html">EN</a><a href="features.html" class="active">中文</a><a href="../ja/features.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -46,7 +47,7 @@
     <source src="../assets/video/hero-features.mp4" type="video/mp4" />
   </video>
   <div class="container">
-    <div class="kicker">功能</div>
+    <div class="kicker">FEATURES</div>
     <h1>Quantrea-X的核心功能</h1>
     <p>每项功能既可单独使用，也可组合使用。</p>
   </div>
@@ -54,46 +55,77 @@
 
 <section class="section">
   <div class="container">
-    <div class="grid cols-2">
-      <div class="card">
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/features/strategy-builder.jpg" alt="策略构建器节点编辑画面" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">策略构建器</span>
-        <h3>基于节点的策略构建器</h3>
-        <p>用聊天方式描述交易想法，AI会将其组装为条件、指标、订单节点。创建的策略会立即回测，您还可以根据结果进行对话式调整，比如发现"因为没有止损导致亏损较大"。</p>
+        <h3>节点式策略构建器</h3>
+        <p class="quote">“如果你想亲手打造心中的交易策略”</p>
+        <p>用自然语言向Quantrea-X策略构建器中的AI提出需求，它会立即以节点连接的方式设计交易策略。从条件设置到进场·出场·止损·止盈，都能把你的逻辑直接做成策略。</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row reverse num-card">
+      <div class="feature-media"><img src="../assets/features/trade-line.jpg" alt="图表交易线画面" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">交易线</span>
         <h3>图表交易线</h3>
-        <p>在图表上画出进场线、止盈线、止损线，满足条件时自动成交。可用标签区分分批建仓等多次进场，并分别连接到不同的止盈线。</p>
+        <p class="quote">“如果你想一边看图表一边直观地交易”</p>
+        <p>直接在图表上画出进场、止盈、止损价格。无需复杂设置，即可按你画的交易线自动执行。</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/features/prediction-candle.jpg" alt="AI预测K线图表画面" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge badge-accent">预测K线</span>
         <h3>AI预测K线</h3>
-        <p>AI预测下一根K线的走势并显示在图表上。5根统计集成预测会重复5次后按多数表决得出最终结果以提高可靠性，单根预测则同时预测当前K线收盘价和下一根K线，还可作为"预测K线规则交易"自动执行。</p>
+        <p>AI预测接下来K线的走势并显示在图表上。5根K线的统计预测会重复5次并以多数决选出最终结果，提高可靠性；1根K线预测则同时预测当前K线的收盘价和下一根K线的走势。</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/features/triple-verify.jpg" alt="AI三重验证预测K线交易画面" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge badge-accent">三重验证</span>
         <h3>AI三重验证预测K线交易</h3>
-        <p>Gemini、Claude、GPT三个AI分别独立预测下一根K线，只有方向一致时才会执行交易。不依赖单一AI，而是让不同AI互相验证。</p>
+        <p>Gemini、Claude、GPT三个AI分别独立预测下一根K线，只有方向一致时才执行交易。不依赖单一AI，而是由不同AI相互验证。</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/features/ai-bot.jpg" alt="AI机器人编辑画面" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">AI机器人</span>
         <h3>AI机器人自动交易</h3>
-        <p>从Gemini、Claude、GPT中选择您想用的引擎，分析盘口和行情，实时执行交易判断。可以设置直接跟随信号、反向操作，或根据市场阶段自动切换。</p>
+        <p>在Gemini、Claude、GPT中选择想用的引擎来分析盘口和行情，实时执行交易判断。还可以设置是直接跟随信号、反向操作，还是根据市场阶段自动切换。</p>
       </div>
-      <div class="card">
-        <span class="badge">阶段判断</span>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/features/phase-detect.jpg" alt="阶段切换检测设置画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">市场阶段判断</span>
         <h3>阶段切换自动交易</h3>
-        <p>通过趋势强度、波动率指标的量化组合，判断当前是上涨、下跌还是盘整阶段。只有匹配当前阶段的策略才会自动运行，避免在不合适的行情中强行交易。</p>
+        <p>通过指标（趋势强度·波动率）自行判断市场处于上涨、下跌还是横盘阶段，并自动切换到相应策略。即使无人盯盘，阶段一变，交易方式也随之改变。</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/features/unattended.jpg" alt="无人值守多账户运营画面" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">无人值守</span>
-        <h3>无人值守多账户运行</h3>
-        <p>即使不打开账户界面，多个账户的策略、交易线、AI机器人也会在后台持续运行。可在同一屏幕汇总查看各账户正在运行的策略与盈亏。</p>
+        <h3>无人值守多账户运营</h3>
+        <p>即使不打开账户画面，多个账户的策略·交易线·AI机器人也会在后台持续运行。可以在一个画面中汇总查看各账户正在运行的策略和盈亏。</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row reverse feature-video-card" onclick="openCarousel()" role="button" tabindex="0">
+      <div class="feature-media"><img src="../assets/mobile/mobile-pair-01.jpg" alt="移动App画面合集" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">移动端</span>
-        <h3>移动端支持</h3>
-        <p>不仅限于PC，通过安卓应用也可以查看交易状况并运行自动交易。</p>
+        <h3>支持移动端 <span class="play-badge">▶ 查看画面</span></h3>
+        <p>不仅是PC，通过安卓App也能查看交易状况并运行自动交易。</p>
       </div>
     </div>
   </div>
@@ -103,15 +135,17 @@
   <div class="container">
     <div class="biz-info">
       <div><strong>GHVIA</strong> · 自动交易程序 Quantrea-X</div>
-      <div>公司 The Class Investment Co., Ltd. (GHVIA) · 代表 朴圭铉 · 营业执照号 243-88-02831</div>
-      <div>地址 大韩民国首尔特别市衿川区数字路9街46, 2层210号（E&amp;C Dream Tower 7）</div>
-      <div>电话 +82-2-522-1060 · 手机 +82-10-3270-6273 · 传真 +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>商号 The Class Investment股份有限公司（GHVIA）· 代表 Park Gyuhyun · 营业执照号 243-88-02831</div>
+      <div>地址 韩国首尔特别市衿川区数码路9街46，2层210号（E&amp;C Dream Tower 7）</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
-    <div class="meta">隐私政策 · 服务条款</div>
+    <div class="meta">隐私政策 · 使用条款</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
 
 </body>

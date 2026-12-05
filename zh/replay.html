@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>回放 · 策略研究 | Quantrea-X</title>
+  <meta name="description" content="Quantrea-X回放：把交易想法做成策略，用历史行情验证，并重播过去的行情进行练习。">
+  <link rel="canonical" href="https://ghvia.com/zh/replay.html" />
+  <link rel="alternate" hreflang="ko" href="https://ghvia.com/replay.html" />
+  <link rel="alternate" hreflang="en" href="https://ghvia.com/en/replay.html" />
+  <link rel="alternate" hreflang="ja" href="https://ghvia.com/ja/replay.html" />
+  <link rel="alternate" hreflang="zh" href="https://ghvia.com/zh/replay.html" />
+  <link rel="alternate" hreflang="x-default" href="https://ghvia.com/replay.html" />
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" href="../assets/logo-ghvia.png" />
+  <meta name="theme-color" content="#6fafc7" />
+  <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
+  <link rel="stylesheet" href="../css/site.css" />
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="../assets/logo-ghvia.png" alt="GHVIA" />
+      GHVIA
+    </a>
+    <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="main menu">
+      <a href="about.html" onclick="closeMenu()">关于Quantrea-X</a>
+      <a href="features.html" onclick="closeMenu()">功能</a>
+      <a href="replay.html" class="active" onclick="closeMenu()">回放</a>
+      <a href="videos.html" onclick="closeMenu()">视频</a>
+      <a href="history.html" onclick="closeMenu()">发展历程·目标</a>
+      <a href="pricing.html" onclick="closeMenu()">价格</a>
+      <a href="company.html" onclick="closeMenu()">公司简介</a>
+      <a href="contact.html" onclick="closeMenu()">联系我们</a>
+      <div class="lang-switch"><a href="../replay.html">KO</a><a href="../en/replay.html">EN</a><a href="replay.html" class="active">中文</a><a href="../ja/replay.html">日本語</a></div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .rp-list{margin:10px 0 0;padding-left:18px;color:var(--muted)} .rp-list li{margin:6px 0} .rp-list b{color:#fff}
+  .rp-box{max-width:880px;margin:0 auto;padding:28px 32px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.02)}
+  .rp-box h3{margin-top:0} .rp-box ul{margin:0;padding-left:18px;color:var(--muted)} .rp-box li{margin:6px 0;word-break:normal}
+  .rp-note{max-width:880px;margin:28px auto 0;font-size:13px;color:var(--muted);line-height:1.7;word-break:normal}
+  .rp-cta{text-align:center;margin-top:36px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+<section class="page-hero">
+  <video autoplay muted loop playsinline poster="../assets/video/hero-features-poster.jpg">
+    <source src="../assets/video/hero-features.mp4" type="video/mp4" />
+  </video>
+  <div class="container">
+    <div class="kicker">QUANTREA-X REPLAY · 策略研究</div>
+    <h1>我的交易想法，真的有效吗？</h1>
+    <p>一款把想法做成策略、用历史行情验证、并重播过去行情进行练习的PC程序。<br/>仅用于研究和练习，不会下真实订单，无需连接证券账户即可立即开始。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/replay/01_builder.jpg" alt="策略构建器积木编辑画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">策略构建器</span>
+        <h3>无需编程 — 用积木，或者用语言</h3>
+        <p class="quote">“要是在这里买就好了……”</p>
+        <p>把移动平均线、RSI、成交量、时间条件等积木连接起来，就成了交易策略。用150多种积木自由组合进场·出场·止损条件。</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/replay/02_ai_make.jpg" alt="用语言描述构建策略的画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">用AI构建</span>
+        <h3>用语言描述，即成策略</h3>
+        <p>像“在5分钟K线上，处于20日均线上方时，RSI跌破30就买入，上涨1%或下跌0.5%就平仓”这样写下来，AI就会把它转换成积木策略。生成的策略以图形显示，可以直接修改使用。</p>
+      </div>
+    </div>
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/replay/03_bt_result.jpg" alt="回测结果画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">回测</span>
+        <h3>用历史行情立即验证</h3>
+        <p class="quote">“我的想法，真的有效吗？”</p>
+        <p>把策略放到历史行情中运行，立即得到最大回撤、交易次数以及每一笔交易的记录。买卖点标注在图表上，可以直观比较好的交易和坏的交易；分段运行还能看出策略是否只在特定时期有效。</p>
+      </div>
+    </div>
+    <div class="feature-row reverse num-card">
+      <div class="feature-media"><img src="../assets/replay/05_replay.jpg" alt="过去行情回放画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">回放</span>
+        <h3>重播过去的行情</h3>
+        <p class="quote">“如果你想在投入真金白银之前充分练习”</p>
+        <p>以1倍到1800倍的任意速度重播过去的行情，看着K线一根根形成。</p><ul class="rp-list"><li><b>挂上策略重播</b> — 跟随观察你的策略在每个时刻如何判断买卖。</li><li><b>亲自练习交易</b> — 用买入·卖出·平仓按钮进行模拟交易，结束后通过成绩单回顾。</li><li><b>与回测比较</b> — 将同一期间的回放结果与回测结果并排比较。</li></ul>
+      </div>
+    </div>
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/replay/06_split.jpg" alt="多图表分屏查看画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">分屏查看</span>
+        <h3>大趋势与小趋势一起看</h3>
+        <p>可同时重播1分钟·5分钟·30分钟等最多6个图表，一边看大趋势和小趋势一边练习。</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/replay/07_lines.jpg" alt="图表交易线画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">交易线</span>
+        <h3>在图表上画线并接收提醒</h3>
+        <p>在图表上画好进场线·止损线·止盈线，价格触及时就会提醒你。回放中同样的交易线也会生效，可以边重播边确认你画的位置是否正确。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="rp-box">
+      <h3>用什么行情数据来研究？</h3>
+      <ul>
+        <li><b>加密货币（比特币等）</b> — 可在程序中直接下载历史行情进行研究。</li>
+        <li><b>期货·股票</b> — 导入你已有的行情数据（如从证券公司HTS导出的Excel等）进行研究。默认提供的范围将在发布时公布。</li>
+      </ul>
+      <h3 style="margin-top:24px">推荐给这些人</h3>
+      <ul>
+        <li>想为凭感觉的交易建立标准的人</li>
+        <li>想用数字确认自己的交易方法是否真正有效的人</li>
+        <li>想在投入真金白银之前用过去的行情充分练习的人</li>
+        <li>不会编程但想打造自己策略的人</li>
+      </ul>
+    </div>
+    <div class="rp-cta">
+      <a class="btn btn-primary" href="contact.html">获取发布通知 · 联系我们</a>
+      <a class="btn" href="videos.html">观看使用教程视频</a>
+    </div>
+    <p class="rp-note">Quantrea-X回放是用于构建、验证和练习交易规则的工具，并非投资咨询或荐股服务。回测和回放结果是基于历史行情计算的示例，并不代表未来收益。所有交易判断及结果由用户本人负责，投资存在本金损失的风险。AI功能有每月使用上限。价格和发布时间确定后将在本页面公布。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="biz-info">
+      <div><strong>GHVIA</strong> · 自动交易程序 Quantrea-X</div>
+      <div>商号 The Class Investment股份有限公司（GHVIA）· 代表 Park Gyuhyun · 营业执照号 243-88-02831</div>
+      <div>地址 韩国首尔特别市衿川区数码路9街46，2层210号（E&amp;C Dream Tower 7）</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
+      <div>© 2026 GHVIA. All rights reserved.</div>
+    </div>
+    <div class="meta">隐私政策 · 使用条款</div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="../js/site.js"></script>
+
+</body>
+</html>

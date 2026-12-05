@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>用视频了解Quantrea-X | GHVIA</title>
-  <meta name="description" content="Quantrea-X功能介绍视频，以及未经剪辑公开的真实账户实盘交易视频。">
+  <title>视频了解Quantrea-X | GHVIA</title>
+  <meta name="description" content="Quantrea-X功能介绍视频，以及如实公开真实账户交易画面的实盘交易视频。">
   <link rel="canonical" href="https://ghvia.com/zh/videos.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/videos.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/videos.html" />
@@ -31,12 +31,13 @@
     <nav class="menu" id="mainMenu" aria-label="main menu">
       <a href="about.html" onclick="closeMenu()">关于Quantrea-X</a>
       <a href="features.html" onclick="closeMenu()">功能</a>
+      <a href="replay.html" onclick="closeMenu()">回放</a>
       <a href="videos.html" class="active" onclick="closeMenu()">视频</a>
-      <a href="history.html" onclick="closeMenu()">发展历程与目标</a>
+      <a href="history.html" onclick="closeMenu()">发展历程·目标</a>
       <a href="pricing.html" onclick="closeMenu()">价格</a>
       <a href="company.html" onclick="closeMenu()">公司简介</a>
       <a href="contact.html" onclick="closeMenu()">联系我们</a>
-      <div class="lang-switch"><a href="../videos.html">KO</a><a href="../en/videos.html">EN</a><a href="../ja/videos.html">日本語</a><a href="videos.html" class="active">中文</a></div>
+      <div class="lang-switch"><a href="../videos.html">KO</a><a href="../en/videos.html">EN</a><a href="videos.html" class="active">中文</a><a href="../ja/videos.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -46,50 +47,20 @@
     <source src="../assets/video/hero-videos.mp4" type="video/mp4" />
   </video>
   <div class="container">
-    <div class="kicker">视频</div>
-    <h1>用视频了解Quantrea-X</h1>
-    <p>功能介绍视频，以及直接从真实账户录制、未经剪辑公开的实盘交易视频。频道：<a href="https://www.youtube.com/@artifact-core" target="_blank" rel="noopener">@artifact-core</a></p>
+    <div class="kicker">VIDEOS</div>
+    <h1>视频了解Quantrea-X</h1>
+    <p>这是介绍Quantrea-X的宣传视频。实盘交易视频可在我们的YouTube频道观看。频道： <a href="https://www.youtube.com/@artifact-core" target="_blank" rel="noopener">@artifact-core</a></p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h3 style="margin-bottom:16px">功能介绍视频</h3>
-    <div class="grid cols-2" style="margin-bottom:48px">
-      <div class="card video-card">
-        <div class="video-frame">
-          <iframe src="https://www.youtube.com/embed/GsXRk13ocjE" title="Quantrea-X 功能介绍" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-        <div class="video-caption">从策略设计 → 回测 → 执行，完整介绍Quantrea-X的运作流程</div>
-      </div>
-    </div>
-
-    <h3 style="margin-bottom:16px">实盘交易视频</h3>
-    <p class="meta" style="color:var(--muted);font-size:13px;margin:-8px 0 16px">以下列表由管理页面（videos-admin.html）更新。加载完成前，默认显示最新视频。</p>
-    <div class="grid cols-3" id="videosGrid">
-      <div class="card video-card">
-        <div class="video-frame"><iframe src="https://www.youtube.com/embed/XDIBKVREA2c" title="Quantrea-X 0508" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      </div>
-      <div class="card video-card">
-        <div class="video-frame"><iframe src="https://www.youtube.com/embed/d_g70JNfCVo" title="Quantrea-X 260507" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      </div>
-      <div class="card video-card">
-        <div class="video-frame"><iframe src="https://www.youtube.com/embed/u6EiTqwRoJc" title="Quantrea-X 260504" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      </div>
-      <div class="card video-card">
-        <div class="video-frame"><iframe src="https://www.youtube.com/embed/XtOJ6gntovU" title="Quantrea-X 260430" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      </div>
-      <div class="card video-card">
-        <div class="video-frame"><iframe src="https://www.youtube.com/embed/Ik8i4hD9uZY" title="Quantrea-X 20260430" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      </div>
-      <div class="card video-card">
-        <div class="video-frame"><iframe src="https://www.youtube.com/embed/qc7PuZ2nEiE" title="Quantrea-X SK하이닉스5분봉 260429" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      </div>
-    </div>
-    <div id="videosPager" style="display:none;justify-content:center;align-items:center;gap:16px;margin-top:24px">
-      <button class="btn" id="videosPrev" onclick="videosPrevPage()">← 上一页</button>
-      <span class="meta" id="videosPageInfo"></span>
-      <button class="btn" id="videosNext" onclick="videosNextPage()">下一页 →</button>
+    <h3 style="margin-bottom:16px">宣传视频</h3>
+    <div class="proof-clip" style="max-width:900px;margin:0 auto">
+      <video controls playsinline poster="../assets/video/promo-ad-poster.jpg">
+        <source src="../assets/video/promo-ad.mp4" type="video/mp4" />
+      </video>
+      <div class="proof-caption">随时随地，与Quantrea-X一起交易。</div>
     </div>
   </div>
 </section>
@@ -98,15 +69,17 @@
   <div class="container">
     <div class="biz-info">
       <div><strong>GHVIA</strong> · 自动交易程序 Quantrea-X</div>
-      <div>公司 The Class Investment Co., Ltd. (GHVIA) · 代表 朴圭铉 · 营业执照号 243-88-02831</div>
-      <div>地址 大韩民国首尔特别市衿川区数字路9街46, 2层210号（E&amp;C Dream Tower 7）</div>
-      <div>电话 +82-2-522-1060 · 手机 +82-10-3270-6273 · 传真 +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>商号 The Class Investment股份有限公司（GHVIA）· 代表 Park Gyuhyun · 营业执照号 243-88-02831</div>
+      <div>地址 韩国首尔特别市衿川区数码路9街46，2层210号（E&amp;C Dream Tower 7）</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
-    <div class="meta">隐私政策 · 服务条款</div>
+    <div class="meta">隐私政策 · 使用条款</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
 
 </body>

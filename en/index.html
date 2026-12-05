@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>GHVIA | Quantrea-X AI Autotrading</title>
-  <meta name="description" content="Quantrea-X: describe your strategy in plain language, AI assembles it into nodes, verifies it with backtesting, then runs it unattended.">
+  <meta name="description" content="Describe your strategy in words and AI assembles it into nodes, verifies it with backtesting and runs it unattended — the AI autotrading program Quantrea-X.">
   <link rel="canonical" href="https://ghvia.com/en/index.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/index.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/index.html" />
@@ -17,6 +17,7 @@
   <meta name="theme-color" content="#6fafc7" />
   <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
   <link rel="stylesheet" href="../css/site.css" />
+  <!-- 12-05 첫 화면 기둥 메뉴 미리보기 (참고: imweb Purevion 포트폴리오의 세로 기둥 메뉴) -->
   <style>
     .pillar-hero{position:relative;height:calc(100vh - 64px);min-height:560px;overflow:hidden;background:#000}
     .pillar-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease}
@@ -65,14 +66,15 @@
     </a>
     <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
     <nav class="menu" id="mainMenu" aria-label="main menu">
-      <a href="about.html" onclick="closeMenu()">About</a>
+      <a href="about.html" onclick="closeMenu()">About Quantrea-X</a>
       <a href="features.html" onclick="closeMenu()">Features</a>
+      <a href="replay.html" onclick="closeMenu()">Replay</a>
       <a href="videos.html" onclick="closeMenu()">Videos</a>
-      <a href="history.html" onclick="closeMenu()">History &amp; Growth</a>
+      <a href="history.html" onclick="closeMenu()">History &amp; Goals</a>
       <a href="pricing.html" onclick="closeMenu()">Pricing</a>
       <a href="company.html" onclick="closeMenu()">Company</a>
       <a href="contact.html" onclick="closeMenu()">Contact</a>
-      <div class="lang-switch"><a href="../index.html">KO</a><a href="index.html" class="active">EN</a><a href="../ja/index.html">日本語</a><a href="../zh/index.html">中文</a></div>
+      <div class="lang-switch"><a href="../index.html">KO</a><a href="index.html" class="active">EN</a><a href="../zh/index.html">中文</a><a href="../ja/index.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -92,17 +94,20 @@
     <a class="pillar" href="about.html" data-video="../assets/video/hero-about.mp4" style="--poster:url(../assets/video/hero-about-poster.jpg)">
       <span class="en">QUANTREA-X</span><span class="ko">Quantrea-X</span><span class="desc">Stocks, futures, options and crypto in one program — AI autotrading you build by describing it</span><span class="go">Learn more →</span>
     </a>
+    <a class="pillar" href="replay.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/replay/05_replay.jpg)">
+      <span class="en">REPLAY</span><span class="ko">Replay · Strategy Lab</span><span class="desc">Replay past markets to test and practice your strategy</span><span class="go">Learn more →</span>
+    </a>
     <a class="pillar" href="features.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/video/hero-features-poster.jpg)">
       <span class="en">FEATURES</span><span class="ko">Key Features</span><span class="desc">Strategy Builder · Trade Lines · Predictive Candles · AI Bot</span><span class="go">Learn more →</span>
     </a>
     <a class="pillar" href="videos.html" data-video="../assets/video/hero-videos.mp4" style="--poster:url(../assets/video/hero-videos-poster.jpg)">
-      <span class="en">VIDEOS</span><span class="ko">Videos</span><span class="desc">Feature walkthroughs + real trading footage</span><span class="go">Learn more →</span>
+      <span class="en">VIDEOS</span><span class="ko">Videos</span><span class="desc">Feature walkthroughs and real trading screens</span><span class="go">Learn more →</span>
     </a>
     <a class="pillar" href="pricing.html" data-video="../assets/video/hero-pricing.mp4" style="--poster:url(../assets/video/hero-pricing-poster.jpg)">
       <span class="en">PRICING</span><span class="ko">Pricing</span><span class="desc">Individual subscriptions · Institutional licensing</span><span class="go">Learn more →</span>
     </a>
     <a class="pillar" href="contact.html" data-video="../assets/video/hero-contact.mp4" style="--poster:url(../assets/video/hero-contact-poster.jpg)">
-      <span class="en">CONTACT</span><span class="ko">Contact</span><span class="desc">Consultation requests and feedback</span><span class="go">Learn more →</span>
+      <span class="en">CONTACT</span><span class="ko">Contact</span><span class="desc">Consultations · Feedback</span><span class="go">Learn more →</span>
     </a>
   </nav>
   <div class="pillar-cta">
@@ -110,21 +115,38 @@
   </div>
 </section>
 
+<section class="section" style="text-align:center">
+  <div class="container">
+    <p class="section-desc" style="max-width:760px;margin-left:auto;margin-right:auto">Manage stocks, futures and crypto in one system — from simple rule-based autotrading to autotrading where AI analyzes the market and data to make decisions.</p>
+
+    <p class="highlight" style="margin-top:32px">Trade Smarter. Automate Everything.</p>
+    <p style="font-weight:700">Quantrea-X takes your trading to a new level.</p>
+
+    <div class="proof-clip" style="max-width:960px;margin:40px auto 0;text-align:left">
+      <img src="../assets/features/product-preview.jpg" alt="Quantrea-X Strategy Builder preview" loading="lazy" />
+      <div class="proof-caption">Node-based Strategy Builder — just connect conditions and your strategy is done.</div>
+    </div>
+  </div>
+</section>
+
+
+
 <footer>
   <div class="container">
     <div class="biz-info">
-      <div><strong>GHVIA</strong> · Trading program Quantrea-X</div>
+      <div><strong>GHVIA</strong> · Autotrading program Quantrea-X</div>
       <div>The Class Investment Co., Ltd. (GHVIA) · CEO Park Gyuhyun · Business Reg. No. 243-88-02831</div>
-      <div>Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Republic of Korea</div>
-      <div>TEL +82-2-522-1060 · Mobile +82-10-3270-6273 · FAX +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>Address: Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Korea</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
     <div class="meta">Privacy Policy · Terms of Service</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
-
 <script>
 // 기둥에 마우스를 올리면 그 페이지 영상으로 천천히 바꾼다(그때만 받음). 폰(820px 이하)에서는 영상 대신 포스터 사진.
 (function(){
@@ -148,6 +170,7 @@
   document.querySelector('.pillars').addEventListener('mouseleave',function(){if(!mq.matches)show(home)});
 })();
 </script>
+
 
 </body>
 </html>

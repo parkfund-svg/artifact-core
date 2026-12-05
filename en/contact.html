@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Contact &amp; Consultation | Quantrea-X</title>
-  <meta name="description" content="Request a Quantrea-X demo or technical consultation.">
+  <meta name="description" content="Quantrea-X demo requests and technical consultation.">
   <link rel="canonical" href="https://ghvia.com/en/contact.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/contact.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/contact.html" />
@@ -29,14 +29,15 @@
     </a>
     <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
     <nav class="menu" id="mainMenu" aria-label="main menu">
-      <a href="about.html" onclick="closeMenu()">About</a>
+      <a href="about.html" onclick="closeMenu()">About Quantrea-X</a>
       <a href="features.html" onclick="closeMenu()">Features</a>
+      <a href="replay.html" onclick="closeMenu()">Replay</a>
       <a href="videos.html" onclick="closeMenu()">Videos</a>
-      <a href="history.html" onclick="closeMenu()">History &amp; Growth</a>
+      <a href="history.html" onclick="closeMenu()">History &amp; Goals</a>
       <a href="pricing.html" onclick="closeMenu()">Pricing</a>
       <a href="company.html" onclick="closeMenu()">Company</a>
       <a href="contact.html" class="active" onclick="closeMenu()">Contact</a>
-      <div class="lang-switch"><a href="../contact.html">KO</a><a href="contact.html" class="active">EN</a><a href="../ja/contact.html">日本語</a><a href="../zh/contact.html">中文</a></div>
+      <div class="lang-switch"><a href="../contact.html">KO</a><a href="contact.html" class="active">EN</a><a href="../zh/contact.html">中文</a><a href="../ja/contact.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -48,7 +49,7 @@
   <div class="container">
     <div class="kicker">CONTACT</div>
     <h1>Contact &amp; Consultation</h1>
-    <p>Request a demo or a technical consultation below. We'll respond within 1 business day. Email: parkfund@naver.com · Tel: +82-2-522-1060 · Fax: +82-2-6944-8260</p>
+    <p>Request a demo or technical consultation. We reply within 1 business day. Email: parkfund@naver.com · Tel: +82-2-522-1060 · Fax: +82-2-6944-8260</p>
   </div>
 </section>
 
@@ -58,7 +59,7 @@
       <div class="form-row">
         <div>
           <label for="name">Name</label>
-          <input id="name" name="name" placeholder="Jane Doe" required />
+          <input id="name" name="name" placeholder="John Doe" required />
         </div>
         <div>
           <label for="email">Email</label>
@@ -67,24 +68,24 @@
       </div>
       <div class="form-row">
         <div>
-          <label>Areas of Interest (select all that apply)</label>
+          <label>Interests (select all that apply)</label>
           <div class="checkbox-row">
-            <label><input type="checkbox" name="interest" value="Quantrea-X Product" /><span>Quantrea-X Product</span></label>
-            <label><input type="checkbox" name="interest" value="Investment" /><span>Investment</span></label>
+            <label><input type="checkbox" name="interest" value="제품 퀀트라엑스" /><span>Product: Quantrea-X</span></label>
+            <label><input type="checkbox" name="interest" value="투자" /><span>Investment</span></label>
           </div>
         </div>
         <div>
-          <label for="time">Preferred Consultation Time</label>
-          <input id="time" name="time" placeholder="e.g. Weekdays 2–5pm KST" />
+          <label for="time">Preferred time for consultation</label>
+          <input id="time" name="time" placeholder="e.g. weekdays 2–5 PM (KST)" />
         </div>
       </div>
       <div>
         <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="Briefly describe your current situation and goals." required></textarea>
+        <textarea id="message" name="message" placeholder="Briefly describe your situation and goals." required></textarea>
       </div>
       <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
-        <button class="btn btn-primary" type="submit">Request Consultation</button>
-        <span class="meta" style="color:var(--muted);font-size:13px">By submitting, you agree to our basic personal data handling policy.</span>
+        <button class="btn btn-primary" type="submit">Send Request</button>
+        <span class="meta" style="color:var(--muted);font-size:13px">By submitting, you agree to the processing of basic personal information.</span>
       </div>
       <div id="submit-status"></div>
     </form>
@@ -94,16 +95,18 @@
 <footer>
   <div class="container">
     <div class="biz-info">
-      <div><strong>GHVIA</strong> · Trading program Quantrea-X</div>
+      <div><strong>GHVIA</strong> · Autotrading program Quantrea-X</div>
       <div>The Class Investment Co., Ltd. (GHVIA) · CEO Park Gyuhyun · Business Reg. No. 243-88-02831</div>
-      <div>Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Republic of Korea</div>
-      <div>TEL +82-2-522-1060 · Mobile +82-10-3270-6273 · FAX +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>Address: Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Korea</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
     <div class="meta">Privacy Policy · Terms of Service</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
 
 </body>

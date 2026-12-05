@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>リプレイ · 戦略研究 | Quantrea-X</title>
+  <meta name="description" content="Quantrea-Xリプレイ：売買アイデアを戦略にし、過去の相場で検証し、過ぎた相場を再生しながら練習。">
+  <link rel="canonical" href="https://ghvia.com/ja/replay.html" />
+  <link rel="alternate" hreflang="ko" href="https://ghvia.com/replay.html" />
+  <link rel="alternate" hreflang="en" href="https://ghvia.com/en/replay.html" />
+  <link rel="alternate" hreflang="ja" href="https://ghvia.com/ja/replay.html" />
+  <link rel="alternate" hreflang="zh" href="https://ghvia.com/zh/replay.html" />
+  <link rel="alternate" hreflang="x-default" href="https://ghvia.com/replay.html" />
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" href="../assets/logo-ghvia.png" />
+  <meta name="theme-color" content="#6fafc7" />
+  <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
+  <link rel="stylesheet" href="../css/site.css" />
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="../assets/logo-ghvia.png" alt="GHVIA" />
+      GHVIA
+    </a>
+    <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="main menu">
+      <a href="about.html" onclick="closeMenu()">Quantrea-Xとは</a>
+      <a href="features.html" onclick="closeMenu()">機能</a>
+      <a href="replay.html" class="active" onclick="closeMenu()">リプレイ</a>
+      <a href="videos.html" onclick="closeMenu()">動画</a>
+      <a href="history.html" onclick="closeMenu()">沿革・目標</a>
+      <a href="pricing.html" onclick="closeMenu()">料金</a>
+      <a href="company.html" onclick="closeMenu()">会社概要</a>
+      <a href="contact.html" onclick="closeMenu()">お問い合わせ</a>
+      <div class="lang-switch"><a href="../replay.html">KO</a><a href="../en/replay.html">EN</a><a href="../zh/replay.html">中文</a><a href="replay.html" class="active">日本語</a></div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .rp-list{margin:10px 0 0;padding-left:18px;color:var(--muted)} .rp-list li{margin:6px 0} .rp-list b{color:#fff}
+  .rp-box{max-width:880px;margin:0 auto;padding:28px 32px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.02)}
+  .rp-box h3{margin-top:0} .rp-box ul{margin:0;padding-left:18px;color:var(--muted)} .rp-box li{margin:6px 0;word-break:normal}
+  .rp-note{max-width:880px;margin:28px auto 0;font-size:13px;color:var(--muted);line-height:1.7;word-break:normal}
+  .rp-cta{text-align:center;margin-top:36px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+<section class="page-hero">
+  <video autoplay muted loop playsinline poster="../assets/video/hero-features-poster.jpg">
+    <source src="../assets/video/hero-features.mp4" type="video/mp4" />
+  </video>
+  <div class="container">
+    <div class="kicker">QUANTREA-X REPLAY · 戦略研究</div>
+    <h1>自分の売買アイデア、本当に通用した？</h1>
+    <p>アイデアを戦略にし、過去の相場で検証し、過ぎた相場を再生しながら練習するPCプログラムです。<br/>実際の注文を出さない研究・練習用なので、証券口座をつながずにすぐ始められます。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/replay/01_builder.jpg" alt="戦略ビルダーのブロック編集画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">戦略ビルダー</span>
+        <h3>コーディングなしで、ブロックで、または言葉で</h3>
+        <p class="quote">「ここで買っていればよかったのに…」</p>
+        <p>移動平均、RSI、出来高、時間条件などのブロックをつなげれば売買戦略になります。150種類以上のブロックで、エントリー・決済・損切りの条件を自由に組み合わせられます。</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/replay/02_ai_make.jpg" alt="言葉で説明して戦略をつくる画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">AIでつくる</span>
+        <h3>言葉で説明すれば戦略に</h3>
+        <p>「5分足で20移動平均の上にあるとき、RSIが30を下回ったら買い、1%上がるか0.5%下がったら手仕舞い」のように書けば、AIがブロック戦略に変換します。できた戦略は図で表示されるので、そのまま修正して使えます。</p>
+      </div>
+    </div>
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/replay/03_bt_result.jpg" alt="バックテスト結果画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">バックテスト</span>
+        <h3>過去の相場ですぐに確認</h3>
+        <p class="quote">「自分のアイデア、本当に通用した？」</p>
+        <p>つくった戦略を過去の相場にかけると、最大ドローダウン、売買回数、一つひとつの売買記録がすぐに出ます。どこで買ってどこで売ったかがチャートに表示され、うまくいった売買とそうでない売買を目で比べられます。期間を分けて回せば、特定の時期にだけ合っていた戦略かどうかも確認できます。</p>
+      </div>
+    </div>
+    <div class="feature-row reverse num-card">
+      <div class="feature-media"><img src="../assets/replay/05_replay.jpg" alt="過去相場のリプレイ画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">リプレイ</span>
+        <h3>過ぎた相場を再生</h3>
+        <p class="quote">「実際のお金を入れる前に十分に練習したいなら」</p>
+        <p>過ぎた相場を1倍から1800倍まで好きな速度で再生し、ローソク足が一本ずつできていく様子を見ます。</p><ul class="rp-list"><li><b>戦略をかけて再生</b> — 自分の戦略がその瞬間どんな判断で売り買いするのかを追いながら見られます。</li><li><b>練習トレード</b> — 買い・売り・決済ボタンで仮想売買をし、終わったら成績表で振り返ります。</li><li><b>バックテストと比較</b> — 同じ期間のリプレイ結果とバックテスト結果を並べて比較します。</li></ul>
+      </div>
+    </div>
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/replay/06_split.jpg" alt="複数チャートの分割表示画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">分割表示</span>
+        <h3>大きな流れと小さな流れを一緒に</h3>
+        <p>1分・5分・30分足など最大6つのチャートを同時に再生でき、大きな流れと小さな流れを一緒に見ながら練習できます。</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/replay/07_lines.jpg" alt="チャート売買ライン画面" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">売買ライン</span>
+        <h3>チャートに線を引いて通知を受け取る</h3>
+        <p>エントリーライン・損切りライン・利確ラインをチャートに引いておくと、価格が届いたときに知らせます。リプレイでも同じ売買ラインが動作するので、引いた位置が正しかったか再生しながら確認できます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="rp-box">
+      <h3>どんな相場データで研究できますか？</h3>
+      <ul>
+        <li><b>仮想通貨（ビットコインなど）</b> — プログラムからすぐに過去の相場を取得して研究できます。</li>
+        <li><b>先物・株式</b> — お持ちの相場データ（証券会社のHTSから出力したExcelなど）を取り込んで研究します。標準で提供する範囲はリリース時にお知らせします。</li>
+      </ul>
+      <h3 style="margin-top:24px">こんな方におすすめ</h3>
+      <ul>
+        <li>感覚でしていた売買に基準をつくりたい方</li>
+        <li>考えておいた売買法が本当に通用するか数字で確かめたい方</li>
+        <li>実際のお金を入れる前に、過去の相場で十分に練習したい方</li>
+        <li>コーディングはできないけれど、自分だけの戦略をつくってみたい方</li>
+      </ul>
+    </div>
+    <div class="rp-cta">
+      <a class="btn btn-primary" href="contact.html">リリース通知 · お問い合わせ</a>
+      <a class="btn" href="videos.html">使い方動画を見る</a>
+    </div>
+    <p class="rp-note">Quantrea-Xリプレイは売買ルールをつくり、検証・練習するためのツールであり、投資助言・銘柄推奨サービスではありません。バックテストとリプレイの結果は過去の相場で計算した例であり、将来の収益を意味するものではありません。すべての売買判断と結果は利用者本人に帰属し、投資には元本割れの可能性があります。AI機能には月間の利用上限があります。料金とリリース時期は決まり次第このページでお知らせします。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="biz-info">
+      <div><strong>GHVIA</strong> · 自動売買プログラム Quantrea-X</div>
+      <div>商号 株式会社ザ・クラスインベストメント（GHVIA）· 代表 Park Gyuhyun · 事業者登録番号 243-88-02831</div>
+      <div>住所 韓国ソウル特別市衿川区デジタル路9ギル46、2階210号（E&amp;C Dream Tower 7次）</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
+      <div>© 2026 GHVIA. All rights reserved.</div>
+    </div>
+    <div class="meta">個人情報保護方針 · 利用規約</div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="../js/site.js"></script>
+
+</body>
+</html>

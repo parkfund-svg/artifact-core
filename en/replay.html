@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Replay · Strategy Lab | Quantrea-X</title>
+  <meta name="description" content="Quantrea-X Replay: turn your trading ideas into strategies, verify them on past prices, and practice by replaying past markets.">
+  <link rel="canonical" href="https://ghvia.com/en/replay.html" />
+  <link rel="alternate" hreflang="ko" href="https://ghvia.com/replay.html" />
+  <link rel="alternate" hreflang="en" href="https://ghvia.com/en/replay.html" />
+  <link rel="alternate" hreflang="ja" href="https://ghvia.com/ja/replay.html" />
+  <link rel="alternate" hreflang="zh" href="https://ghvia.com/zh/replay.html" />
+  <link rel="alternate" hreflang="x-default" href="https://ghvia.com/replay.html" />
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" href="../assets/logo-ghvia.png" />
+  <meta name="theme-color" content="#6fafc7" />
+  <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
+  <link rel="stylesheet" href="../css/site.css" />
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="../assets/logo-ghvia.png" alt="GHVIA" />
+      GHVIA
+    </a>
+    <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="main menu">
+      <a href="about.html" onclick="closeMenu()">About Quantrea-X</a>
+      <a href="features.html" onclick="closeMenu()">Features</a>
+      <a href="replay.html" class="active" onclick="closeMenu()">Replay</a>
+      <a href="videos.html" onclick="closeMenu()">Videos</a>
+      <a href="history.html" onclick="closeMenu()">History &amp; Goals</a>
+      <a href="pricing.html" onclick="closeMenu()">Pricing</a>
+      <a href="company.html" onclick="closeMenu()">Company</a>
+      <a href="contact.html" onclick="closeMenu()">Contact</a>
+      <div class="lang-switch"><a href="../replay.html">KO</a><a href="replay.html" class="active">EN</a><a href="../zh/replay.html">中文</a><a href="../ja/replay.html">日本語</a></div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .rp-list{margin:10px 0 0;padding-left:18px;color:var(--muted)} .rp-list li{margin:6px 0} .rp-list b{color:#fff}
+  .rp-box{max-width:880px;margin:0 auto;padding:28px 32px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.02)}
+  .rp-box h3{margin-top:0} .rp-box ul{margin:0;padding-left:18px;color:var(--muted)} .rp-box li{margin:6px 0;word-break:keep-all}
+  .rp-note{max-width:880px;margin:28px auto 0;font-size:13px;color:var(--muted);line-height:1.7;word-break:keep-all}
+  .rp-cta{text-align:center;margin-top:36px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+<section class="page-hero">
+  <video autoplay muted loop playsinline poster="../assets/video/hero-features-poster.jpg">
+    <source src="../assets/video/hero-features.mp4" type="video/mp4" />
+  </video>
+  <div class="container">
+    <div class="kicker">QUANTREA-X REPLAY · STRATEGY LAB</div>
+    <h1>Did my trading idea really work?</h1>
+    <p>A PC program to turn ideas into strategies, verify them on past prices, and practice by replaying past markets.<br/>It is for research and practice only and places no real orders, so you can start right away without connecting a brokerage account.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/replay/01_builder.jpg" alt="Strategy Builder block editor" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Strategy Builder</span>
+        <h3>No coding — with blocks, or in words</h3>
+        <p class="quote">"If only I had bought right there…"</p>
+        <p>Chain blocks such as moving averages, RSI, volume and time conditions to make a trading strategy. Combine entry, exit and stop-loss conditions freely from over 150 blocks.</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/replay/02_ai_make.jpg" alt="Building a strategy by describing it" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Build with AI</span>
+        <h3>Describe it, get a strategy</h3>
+        <p>Write something like "On the 5-minute chart, when above the 20 MA, buy if RSI drops below 30; close at +1% or −0.5%" and AI turns it into a block strategy. The strategy is shown as a diagram, so you can edit it directly.</p>
+      </div>
+    </div>
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/replay/03_bt_result.jpg" alt="Backtest results" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Backtest</span>
+        <h3>Check it on past prices</h3>
+        <p class="quote">"Did my idea really work?"</p>
+        <p>Run your strategy on past prices and instantly see the maximum drawdown, number of trades and a record of every trade. Buys and sells are marked on the chart so you can compare good and bad trades at a glance, and splitting the period shows whether a strategy only worked at certain times.</p>
+      </div>
+    </div>
+    <div class="feature-row reverse num-card">
+      <div class="feature-media"><img src="../assets/replay/05_replay.jpg" alt="Replaying a past market" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Replay</span>
+        <h3>Replay past markets</h3>
+        <p class="quote">"If you want plenty of practice before putting in real money"</p>
+        <p>Replay past markets at any speed from 1x to 1800x and watch candles form one by one.</p><ul class="rp-list"><li><b>Replay with a strategy</b> — follow what your strategy decides to buy or sell at each moment.</li><li><b>Practice trading</b> — trade virtually with Buy, Sell and Close buttons, then review your report card.</li><li><b>Compare with backtest</b> — compare replay results and backtest results for the same period side by side.</li></ul>
+      </div>
+    </div>
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/replay/06_split.jpg" alt="Split view of multiple charts" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Split View</span>
+        <h3>Big picture and small picture together</h3>
+        <p>Replay up to 6 charts at once, such as 1-, 5- and 30-minute charts, and practice while watching the big and small trends together.</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/replay/07_lines.jpg" alt="Chart trade lines" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Trade Lines</span>
+        <h3>Draw lines on the chart, get alerts</h3>
+        <p>Draw entry, stop-loss and take-profit lines on the chart and get alerted when the price touches them. The same lines work in Replay, so you can check whether your levels were right.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="rp-box">
+      <h3>What market data can I research with?</h3>
+      <ul>
+        <li><b>Crypto (Bitcoin, etc.)</b> — download past prices right in the program and start researching.</li>
+        <li><b>Futures · Stocks</b> — load price data you already have (e.g. Excel files exported from your broker's HTS). The data included by default will be announced at launch.</li>
+      </ul>
+      <h3 style="margin-top:24px">Recommended for</h3>
+      <ul>
+        <li>Those who want rules for trading they used to do by feel</li>
+        <li>Those who want to check in numbers whether their trading method really works</li>
+        <li>Those who want plenty of practice on past markets before putting in real money</li>
+        <li>Those who can't code but want to build their own strategy</li>
+      </ul>
+    </div>
+    <div class="rp-cta">
+      <a class="btn btn-primary" href="contact.html">Get launch updates · Contact us</a>
+      <a class="btn" href="videos.html">Watch how-to videos</a>
+    </div>
+    <p class="rp-note">Quantrea-X Replay is a tool for building, verifying and practicing trading rules, not an investment advisory or stock recommendation service. Backtest and replay results are examples calculated on past prices and do not imply future returns. All trading decisions and results are the user's own responsibility, and investing carries a risk of losing principal. AI features have a monthly usage limit. Pricing and launch dates will be announced on this page once decided.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="biz-info">
+      <div><strong>GHVIA</strong> · Autotrading program Quantrea-X</div>
+      <div>The Class Investment Co., Ltd. (GHVIA) · CEO Park Gyuhyun · Business Reg. No. 243-88-02831</div>
+      <div>Address: Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Korea</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
+      <div>© 2026 GHVIA. All rights reserved.</div>
+    </div>
+    <div class="meta">Privacy Policy · Terms of Service</div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="../js/site.js"></script>
+
+</body>
+</html>

@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>About Quantrea-X | GHVIA</title>
-  <meta name="description" content="Quantrea-X combines an AI that designs strategies with a local engine that executes them.">
+  <meta name="description" content="Quantrea-X is an AI autotrading program that combines strategy-designing AI with a local execution engine.">
   <link rel="canonical" href="https://ghvia.com/en/about.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/about.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/about.html" />
@@ -29,14 +29,15 @@
     </a>
     <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
     <nav class="menu" id="mainMenu" aria-label="main menu">
-      <a href="about.html" class="active" onclick="closeMenu()">About</a>
+      <a href="about.html" class="active" onclick="closeMenu()">About Quantrea-X</a>
       <a href="features.html" onclick="closeMenu()">Features</a>
+      <a href="replay.html" onclick="closeMenu()">Replay</a>
       <a href="videos.html" onclick="closeMenu()">Videos</a>
-      <a href="history.html" onclick="closeMenu()">History &amp; Growth</a>
+      <a href="history.html" onclick="closeMenu()">History &amp; Goals</a>
       <a href="pricing.html" onclick="closeMenu()">Pricing</a>
       <a href="company.html" onclick="closeMenu()">Company</a>
       <a href="contact.html" onclick="closeMenu()">Contact</a>
-      <div class="lang-switch"><a href="../about.html">KO</a><a href="about.html" class="active">EN</a><a href="../ja/about.html">日本語</a><a href="../zh/about.html">中文</a></div>
+      <div class="lang-switch"><a href="../about.html">KO</a><a href="about.html" class="active">EN</a><a href="../zh/about.html">中文</a><a href="../ja/about.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -47,56 +48,78 @@
   </video>
   <div class="container">
     <div class="kicker">ABOUT QUANTREA-X</div>
-    <h1>What is Quantrea-X</h1>
-    <p>An AI autotrading program that combines an AI that designs strategies with a local engine that executes them quickly and consistently. No coding required — describe your trading idea in plain language and it becomes an executable strategy.</p>
+    <h1>What is Quantrea-X?</h1>
+    <p>You build the strategy, it runs automatically. Exactly the way you trade.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="concept-box">
-      <h3>💡 How Quantrea-X Works</h3>
-      <div class="grid cols-3">
-        <div>
-          <strong class="label">1. Design (AI)</strong>
-          <p>The AI analyzes your trading idea described in natural language and assembles it into a strategy graph made of nodes (conditions, indicators, orders).</p>
-        </div>
-        <div>
-          <strong class="label">2. Verify (Backtest)</strong>
-          <p>The assembled strategy is immediately backtested against historical prices, and the AI reviews the results (win rate, Sharpe ratio, MDD) to refine the strategy.</p>
-        </div>
-        <div>
-          <strong class="label">3. Execute (Local Engine)</strong>
-          <p>Once verified, the strategy graph runs repeatedly on the local engine without further AI calls — fast, low-cost, and running continuously even with no screen open.</p>
-        </div>
+    <div class="intro-block">
+      <p><strong>Quantrea-X is an AI trading platform where you build your own trading strategies, verify them, and connect them all the way to live autotrading</strong>.</p>
+      <p>No complex coding needed. Design strategies by connecting nodes, draw trade lines right on the chart, or let AI handle market analysis and decisions.</p>
+      <p class="highlight">Strategy Builder · Trade Lines · Predictive Candles · AI Bot</p>
+      <p class="muted-note">Quantrea-X doesn't force one approach. Design as much as you want yourself, and leave as much as you want to AI.</p>
+    </div>
+
+    <div class="section-kicker" style="text-align:center">4 WAYS, 1 PLATFORM</div>
+    <h2 style="text-align:center">4 approaches, one trading platform</h2>
+
+    <div class="grid cols-2" style="margin-top:32px">
+      <div class="card num-card">
+        <div class="num">01</div>
+        <h3>Strategy Builder</h3>
+        <p class="quote">"If you want to build the strategy you have in mind"</p>
+        <p>Connect conditions and indicators as nodes to design your own strategy without complex coding. From conditions to entry, exit, stop-loss and take-profit, turn your own logic into a strategy.</p>
+      </div>
+      <div class="card num-card">
+        <div class="num">02</div>
+        <h3>Trade Lines</h3>
+        <p class="quote">"If you want to trade intuitively while watching the chart"</p>
+        <p>Draw entry, take-profit and stop-loss prices right on the chart. Without complex settings, trades run automatically based on the lines you draw.</p>
+      </div>
+      <div class="card num-card">
+        <div class="num">03</div>
+        <h3>Predictive Candles</h3>
+        <p class="quote">"If you want to ask AI about the market's next move"</p>
+        <p>Several AIs each predict the next candle from market data, and their different predictions are compared and cross-checked. Instead of relying on one AI's judgment, it analyzes market possibilities through multiple predictions.</p>
+      </div>
+      <div class="card num-card">
+        <div class="num">04</div>
+        <h3>AI Bot</h3>
+        <p class="quote">"If you want to leave market judgment to AI"</p>
+        <p>The AI bot reads real-time prices and order book data and analyzes market conditions. Beyond repeating fixed rules, AI can decide whether and which way to trade according to the market, and execute it.</p>
       </div>
     </div>
 
-    <h3 style="margin-bottom:16px">Live Screen</h3>
+    <h3 style="margin:56px 0 16px">Real Screen</h3>
     <div class="proof-clip">
-      <video autoplay muted loop playsinline>
+      <video controls playsinline poster="../assets/video/demo-quantrea-x-poster.jpg">
         <source src="../assets/video/demo-quantrea-x.mp4" type="video/mp4" />
       </video>
-      <div class="proof-caption">AI trading starts → buy order fills in real time → the uptrend continues. This is the actual account screen, unedited.</div>
+      <div class="proof-caption">From entry to exit, exactly as on the real account screen. (4 h 25 min of real trading compressed into 2 min)</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center">
+    <h2>Anyone can start their own way.</h2>
+
+    <div class="qa-list" style="max-width:560px;margin-left:auto;margin-right:auto;text-align:left">
+      <div class="qa-item"><span class="q">Do I want to design strategies myself?</span> <span class="a">→ Strategy Builder</span></div>
+      <div class="qa-item"><span class="q">Do I want to trade intuitively from the chart?</span> <span class="a">→ Trade Lines</span></div>
+      <div class="qa-item"><span class="q">Do I want to use AI market predictions?</span> <span class="a">→ Predictive Candles</span></div>
+      <div class="qa-item"><span class="q">Do I want to leave market judgment and trading to AI?</span> <span class="a">→ AI Bot</span></div>
     </div>
 
-    <div class="grid cols-4">
-      <div class="card">
-        <h3>Node-Based Strategies</h3>
-        <p>Combine condition, indicator, and order nodes without coding to build your own trading logic.</p>
-      </div>
-      <div class="card">
-        <h3>Instant Backtesting</h3>
-        <p>Verify a strategy against real prices the moment you build it, then refine the results through conversation.</p>
-      </div>
-      <div class="card">
-        <h3>Unattended Execution</h3>
-        <p>Strategies, trade lines, and AI bots keep running in the background per account, even with no screen open.</p>
-      </div>
-      <div class="card">
-        <h3>Multi-Asset Coverage</h3>
-        <p>Manage domestic and overseas futures/options, domestic and overseas stocks, and crypto — all in one program.</p>
-      </div>
+    <p class="highlight" style="margin-top:8px">The methods differ, but the goal is one:<br>automating more disciplined trading.</p>
+
+    <p class="section-desc" style="margin-left:auto;margin-right:auto">From the part where people build strategies to the part where AI makes decisions, Quantrea-X brings the many forms of autotrading into one platform.</p>
+    <p style="font-weight:700">Start with whatever fits the way you trade.<br>Quantrea-X connects the rest.</p>
+
+    <div class="hero-actions" style="justify-content:center;margin-top:24px">
+      <a href="contact.html" class="btn btn-primary">Request a Consultation</a>
     </div>
   </div>
 </section>
@@ -104,16 +127,18 @@
 <footer>
   <div class="container">
     <div class="biz-info">
-      <div><strong>GHVIA</strong> · Trading program Quantrea-X</div>
+      <div><strong>GHVIA</strong> · Autotrading program Quantrea-X</div>
       <div>The Class Investment Co., Ltd. (GHVIA) · CEO Park Gyuhyun · Business Reg. No. 243-88-02831</div>
-      <div>Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Republic of Korea</div>
-      <div>TEL +82-2-522-1060 · Mobile +82-10-3270-6273 · FAX +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>Address: Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Korea</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
     <div class="meta">Privacy Policy · Terms of Service</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
 
 </body>

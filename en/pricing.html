@@ -29,14 +29,15 @@
     </a>
     <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
     <nav class="menu" id="mainMenu" aria-label="main menu">
-      <a href="about.html" onclick="closeMenu()">About</a>
+      <a href="about.html" onclick="closeMenu()">About Quantrea-X</a>
       <a href="features.html" onclick="closeMenu()">Features</a>
+      <a href="replay.html" onclick="closeMenu()">Replay</a>
       <a href="videos.html" onclick="closeMenu()">Videos</a>
-      <a href="history.html" onclick="closeMenu()">History &amp; Growth</a>
+      <a href="history.html" onclick="closeMenu()">History &amp; Goals</a>
       <a href="pricing.html" class="active" onclick="closeMenu()">Pricing</a>
       <a href="company.html" onclick="closeMenu()">Company</a>
       <a href="contact.html" onclick="closeMenu()">Contact</a>
-      <div class="lang-switch"><a href="../pricing.html">KO</a><a href="pricing.html" class="active">EN</a><a href="../ja/pricing.html">日本語</a><a href="../zh/pricing.html">中文</a></div>
+      <div class="lang-switch"><a href="../pricing.html">KO</a><a href="pricing.html" class="active">EN</a><a href="../zh/pricing.html">中文</a><a href="../ja/pricing.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -48,7 +49,7 @@
   <div class="container">
     <div class="kicker">PRICING</div>
     <h1>Pricing</h1>
-    <p>Subscription plans for individual investors. Payment integration is in progress — for now, please contact us for details.</p>
+    <p>Building strategies and backtesting are free; subscribe to what you need, from signal alerts to autotrading and AI. Billed monthly to your registered card; cancel anytime.</p>
   </div>
 </section>
 
@@ -56,65 +57,70 @@
   <div class="container">
     <div class="pricing">
       <div class="price-card">
-        
-        <h3>Basic</h3>
+        <h3>Strategy Builder</h3>
+        <div class="price">Free</div>
+        <ul><li>Build strategies with blocks (unlimited)</li><li>Backtesting and per-timeframe validation</li><li>A few AI strategy builds per month</li><li>Trade lines and basic tools</li></ul>
+        <a href="../signup.html" class="btn btn-block">Start for free</a>
+      </div>
+      <div class="price-card">
+        <h3>Signal Alerts</h3>
         <div class="price">₩120,000 <span class="unit">/ mo</span></div>
-        <ul><li>Basic strategy builder nodes</li><li>Unlimited paper-trading verification</li><li>Single-candle AI prediction view</li></ul>
-        <a href="contact.html" class="btn btn-block">Contact Us</a>
+        <ul><li>Full Strategy Builder</li><li>Real-time signal alerts with broker price feeds</li><li>Alerts when a trade line is touched</li><li>You place orders yourself (crypto alerts need no connection)</li></ul>
+        <a href="../subscribe.html?plan=signal" data-plan="signal" class="btn btn-block">Subscribe</a>
       </div>
       <div class="price-card featured">
         <span class="badge badge-accent">Popular</span>
-        <h3>Pro</h3>
+        <h3>Autotrading</h3>
         <div class="price">₩290,000 <span class="unit">/ mo</span></div>
-        <ul><li>AI bot autotrading (Gemini)</li><li>Automatic chart trade-line execution</li><li>1 live account connection</li><li>5-candle predictive ensemble</li></ul>
-        <a href="contact.html" class="btn btn-primary btn-block">Contact Us</a>
+        <ul><li>Everything in Signal Alerts</li><li>Automatic orders following your strategy</li><li>Automatic execution on trade lines</li><li>Connect live and paper brokerage accounts</li></ul>
+        <a href="../subscribe.html?plan=auto" data-plan="auto" class="btn btn-primary btn-block">Subscribe</a>
       </div>
       <div class="price-card">
-        
-        <h3>Premium</h3>
+        <h3>Quantrea All</h3>
         <div class="price">₩480,000 <span class="unit">/ mo</span></div>
-        <ul><li>Full access to premium nodes</li><li>Unattended multi-account autotrading</li><li>Choice of AI engine (including Claude &amp; GPT)</li><li>Predictive-candle rule trading, priority support</li></ul>
-        <a href="contact.html" class="btn btn-block">Contact Us</a>
+        <ul><li>Everything in Autotrading</li><li>AI Bot Autotrading</li><li>Pivot auto trade lines · predictive candles</li><li>Generous premium blocks and AI, priority support</li></ul>
+        <a href="../subscribe.html?plan=full" data-plan="full" class="btn btn-block">Subscribe</a>
       </div>
     </div>
+    <p style="color:var(--muted);font-size:13px;margin-top:16px">Verified advanced strategies can be purchased separately from subscription tiers (coming soon).</p>
 
     <div class="card" style="margin-top:32px">
-      <span class="badge badge-accent">For Institutions &amp; High-Net-Worth Clients</span>
-      <h3 style="margin-top:8px">Verified Strategy Licensing</h3>
-      <p style="margin-bottom:20px">We license phase-switching strategies and predictive-candle rule-trading strategies — both verified through live-style backtesting — for institutional or asset management use. Exact terms are negotiated separately based on AUM and customization scope.</p>
+      <span class="badge badge-accent">For institutions · high-net-worth investors</span>
+      <h3 style="margin-top:8px">Verified Strategy Licenses</h3>
+      <p style="margin-bottom:20px">We license regime-switching strategies and predictive candle rule-trading strategies, verified by real backtests, for institutional and asset-management use. Exact terms are negotiated based on fund size and customization scope.</p>
       <div class="table-scroll">
         <table class="institutional-table">
           <thead>
-            <tr><th>Product</th><th>Description</th><th>Guide Price</th></tr>
+            <tr><th>Product</th><th>Details</th><th>Guide price</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td>Phase-Switching Strategy Package</td>
-              <td>3 strategies (bull/bear/sideways) + backtest report, 1-year license</td>
+              <td>Regime-switching strategy package</td>
+              <td>Bull, bear and ranging strategies + backtest report, 1-year license</td>
               <td class="price-cell">₩30M – ₩80M</td>
             </tr><tr>
-              <td>Predictive-Candle Rule Trading Strategy</td>
+              <td>Predictive candle rule-trading strategy</td>
               <td>Includes custom prediction model tuning, 1-year license</td>
               <td class="price-cell">₩50M – ₩150M</td>
             </tr><tr>
-              <td>Custom Strategy Development</td>
-              <td>Dedicated strategy design tailored to your asset classes and risk limits</td>
-              <td class="price-cell">Negotiated separately</td>
+              <td>Custom strategy development</td>
+              <td>Dedicated strategy designed for your asset classes and risk limits</td>
+              <td class="price-cell">By negotiation</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="meta" style="color:var(--muted);font-size:13px;margin-top:16px">The prices above are guide prices; actual contracts are adjusted based on AUM, term, and performance-linked conditions.</p>
+      <p class="meta" style="color:var(--muted);font-size:13px;margin-top:16px">These are guide prices; actual contracts are adjusted by fund size, term and performance-linked conditions.</p>
     </div>
 
     <div style="margin-top:32px">
       <div class="section-kicker">DOWNLOAD</div>
       <h2 style="margin-bottom:12px">Download</h2>
-      <p class="section-desc" style="margin-bottom:20px">Windows / Android apps are available to subscribing members only.</p>
+      <p class="section-desc" style="margin-bottom:20px">The Windows / Android apps are available to subscribers only.</p>
       <div class="gated-card">
         <div class="lock-icon">🔒</div>
-        <p style="margin-bottom:16px">Payment and membership integration is currently in progress — contact us and we'll walk you through how to download.</p>
-        <a href="contact.html" class="btn btn-primary">Contact Us for Download Instructions</a>
+        <p style="margin-bottom:16px">Payment and membership integration is being prepared — leave an inquiry and we'll tell you how to download.</p>
+        <a href="contact.html" class="btn btn-primary">Contact us for download details</a>
       </div>
     </div>
   </div>
@@ -123,17 +129,22 @@
 <footer>
   <div class="container">
     <div class="biz-info">
-      <div><strong>GHVIA</strong> · Trading program Quantrea-X</div>
+      <div><strong>GHVIA</strong> · Autotrading program Quantrea-X</div>
       <div>The Class Investment Co., Ltd. (GHVIA) · CEO Park Gyuhyun · Business Reg. No. 243-88-02831</div>
-      <div>Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Republic of Korea</div>
-      <div>TEL +82-2-522-1060 · Mobile +82-10-3270-6273 · FAX +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>Address: Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Korea</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
     <div class="meta">Privacy Policy · Terms of Service</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-functions-compat.js"></script>
 <script src="../js/site.js"></script>
+<script src="../js/billing.js"></script>
 
 </body>
 </html>

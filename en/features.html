@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Key Features | Quantrea-X</title>
-  <meta name="description" content="Node-based strategy builder, chart trade lines, AI predictive candles, AI bot autotrading, and more.">
+  <meta name="description" content="Quantrea-X key features: node-based Strategy Builder, chart trade lines, AI predictive candles, AI bot autotrading and more.">
   <link rel="canonical" href="https://ghvia.com/en/features.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/features.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/features.html" />
@@ -29,14 +29,15 @@
     </a>
     <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
     <nav class="menu" id="mainMenu" aria-label="main menu">
-      <a href="about.html" onclick="closeMenu()">About</a>
+      <a href="about.html" onclick="closeMenu()">About Quantrea-X</a>
       <a href="features.html" class="active" onclick="closeMenu()">Features</a>
+      <a href="replay.html" onclick="closeMenu()">Replay</a>
       <a href="videos.html" onclick="closeMenu()">Videos</a>
-      <a href="history.html" onclick="closeMenu()">History &amp; Growth</a>
+      <a href="history.html" onclick="closeMenu()">History &amp; Goals</a>
       <a href="pricing.html" onclick="closeMenu()">Pricing</a>
       <a href="company.html" onclick="closeMenu()">Company</a>
       <a href="contact.html" onclick="closeMenu()">Contact</a>
-      <div class="lang-switch"><a href="../features.html">KO</a><a href="features.html" class="active">EN</a><a href="../ja/features.html">日本語</a><a href="../zh/features.html">中文</a></div>
+      <div class="lang-switch"><a href="../features.html">KO</a><a href="features.html" class="active">EN</a><a href="../zh/features.html">中文</a><a href="../ja/features.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -48,52 +49,83 @@
   <div class="container">
     <div class="kicker">FEATURES</div>
     <h1>Key Features of Quantrea-X</h1>
-    <p>Every feature works on its own, or combined with the others.</p>
+    <p>Each feature can be used on its own or in combination.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="grid cols-2">
-      <div class="card">
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="../assets/features/strategy-builder.jpg" alt="Strategy Builder node editor" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">Strategy Builder</span>
-        <h3>Node-Based Strategy Builder</h3>
-        <p>Describe your trading idea in chat and the AI assembles it into condition, indicator, and order nodes. The strategy is backtested immediately, and you can refine it through conversation based on the results — like noticing "losses were large because there was no stop-loss."</p>
+        <h3>Node-based Strategy Builder</h3>
+        <p class="quote">"If you want to build the strategy you have in mind"</p>
+        <p>Ask the AI in Quantrea-X's Strategy Builder in plain language and it instantly designs a strategy as connected nodes. From conditions to entry, exit, stop-loss and take-profit, turn your own logic into a strategy.</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row reverse num-card">
+      <div class="feature-media"><img src="../assets/features/trade-line.jpg" alt="Chart trade lines" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">Trade Lines</span>
         <h3>Chart Trade Lines</h3>
-        <p>Draw entry, take-profit, and stop-loss lines on the chart, and orders fire automatically when conditions are met. Tag multiple entries — like scaling in — and connect each to a different take-profit line.</p>
+        <p class="quote">"If you want to trade intuitively while watching the chart"</p>
+        <p>Draw entry, take-profit and stop-loss prices right on the chart. Without complex settings, trades run automatically based on the lines you draw.</p>
       </div>
-      <div class="card">
-        <span class="badge badge-accent">Predictive Candle</span>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/features/prediction-candle.jpg" alt="AI predictive candle chart" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge badge-accent">Predictive Candles</span>
         <h3>AI Predictive Candles</h3>
-        <p>AI predicts the next candle's movement and displays it on the chart. The 5-candle statistical ensemble runs 5 times and takes a majority vote for higher reliability, while the single-candle prediction forecasts both the current candle's close and the next candle — and can even auto-execute as "predictive-candle rule trading."</p>
+        <p>AI predicts the flow of the next candles and shows it on the chart. The 5-candle statistical prediction runs 5 times and picks the final one by majority vote for higher reliability; the 1-candle prediction forecasts both the close of the current candle and the next candle's flow.</p>
       </div>
-      <div class="card">
-        <span class="badge badge-accent">Triple Verification</span>
-        <h3>AI Triple-Verified Predictive Trading</h3>
-        <p>Gemini, Claude, and GPT each independently predict the next candle, and a trade is only placed when all three agree on direction. Instead of relying on a single AI, different AIs cross-verify one another.</p>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/features/triple-verify.jpg" alt="AI triple-checked predictive candle trading" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge badge-accent">Triple Check</span>
+        <h3>AI Triple-Checked Predictive Candle Trading</h3>
+        <p>Gemini, Claude and GPT each predict the next candle independently, and a trade is taken only when their directions agree. Instead of relying on one AI, different AIs check each other.</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/features/ai-bot.jpg" alt="AI bot editor" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">AI Bot</span>
         <h3>AI Bot Autotrading</h3>
-        <p>Choose your preferred engine — Gemini, Claude, or GPT — to analyze the order book and price action and execute trading decisions in real time. You can follow the signal as-is, reverse it, or have it switch automatically depending on market phase.</p>
+        <p>Choose Gemini, Claude or GPT to analyze the order book and prices and make trading decisions in real time. You can also set whether to follow the signal as is, reverse it, or switch automatically with the market regime.</p>
       </div>
-      <div class="card">
-        <span class="badge">Phase Detection</span>
-        <h3>Phase-Adaptive Autotrading</h3>
-        <p>Indicators for trend strength and volatility determine whether the market is trending up, down, or sideways. Only the strategy suited to the current phase runs automatically, preventing forced trades in the wrong conditions.</p>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="../assets/features/phase-detect.jpg" alt="Regime-switch detection settings" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">Regime Detection</span>
+        <h3>Regime-Switching Autotrading</h3>
+        <p>It decides on its own whether the market is rising, falling or ranging using indicators (trend strength, volatility) and automatically switches to the matching strategy. Even when no one is watching, the trading style changes as the regime changes.</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media"><img src="../assets/features/unattended.jpg" alt="Unattended multi-account operation" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">Unattended</span>
         <h3>Unattended Multi-Account Operation</h3>
-        <p>Strategies, trade lines, and AI bots for multiple accounts keep running in the background even without the screen open. View running strategies and P&amp;L for every account in one place.</p>
+        <p>Strategies, trade lines and AI bots on multiple accounts keep running in the background even when the account screens are closed. See running strategies and P&amp;L per account on one screen.</p>
       </div>
-      <div class="card">
+    </div>
+
+    <div class="feature-row reverse feature-video-card" onclick="openCarousel()" role="button" tabindex="0">
+      <div class="feature-media"><img src="../assets/mobile/mobile-pair-01.jpg" alt="Mobile app screens" loading="lazy" /></div>
+      <div class="feature-body">
         <span class="badge">Mobile</span>
-        <h3>Mobile Support</h3>
-        <p>Check trading status and run autotrading from the Android app, not just on PC.</p>
+        <h3>Mobile Support <span class="play-badge">▶ View screens</span></h3>
+        <p>Not only on PC — check your trading status and run autotrading from the Android app too.</p>
       </div>
     </div>
   </div>
@@ -102,16 +134,18 @@
 <footer>
   <div class="container">
     <div class="biz-info">
-      <div><strong>GHVIA</strong> · Trading program Quantrea-X</div>
+      <div><strong>GHVIA</strong> · Autotrading program Quantrea-X</div>
       <div>The Class Investment Co., Ltd. (GHVIA) · CEO Park Gyuhyun · Business Reg. No. 243-88-02831</div>
-      <div>Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Republic of Korea</div>
-      <div>TEL +82-2-522-1060 · Mobile +82-10-3270-6273 · FAX +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>Address: Room 210, 2F, E&amp;C Dream Tower 7, 46 Digital-ro 9-gil, Geumcheon-gu, Seoul, Korea</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
     <div class="meta">Privacy Policy · Terms of Service</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
 
 </body>

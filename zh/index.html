@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>GHVIA | Quantrea-X AI自动交易</title>
-  <meta name="description" content="Quantrea-X：用语言描述策略，AI将其组装为节点，通过回测验证后无人值守自动执行的AI自动交易程序。">
+  <meta name="description" content="用语言描述策略，AI将其组装为节点，经回测验证后无人值守自动执行的AI自动交易程序Quantrea-X。">
   <link rel="canonical" href="https://ghvia.com/zh/index.html" />
   <link rel="alternate" hreflang="ko" href="https://ghvia.com/index.html" />
   <link rel="alternate" hreflang="en" href="https://ghvia.com/en/index.html" />
@@ -17,6 +17,7 @@
   <meta name="theme-color" content="#6fafc7" />
   <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
   <link rel="stylesheet" href="../css/site.css" />
+  <!-- 12-05 첫 화면 기둥 메뉴 미리보기 (참고: imweb Purevion 포트폴리오의 세로 기둥 메뉴) -->
   <style>
     .pillar-hero{position:relative;height:calc(100vh - 64px);min-height:560px;overflow:hidden;background:#000}
     .pillar-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease}
@@ -27,8 +28,8 @@
     .pillar-brand .k{letter-spacing:.2em;font-size:13px;color:var(--muted)}
     .pillar-brand h1{margin:10px 0 6px;font-size:clamp(28px,3.4vw,46px);line-height:1.2}
     .pillar-brand h1 em{font-style:normal;color:var(--accent)}
-    .pillar-brand p{margin:0;color:#cfd6e0;word-break:keep-all}
-    .pillar-hero,.pillar-hero *{word-break:keep-all}
+    .pillar-brand p{margin:0;color:#cfd6e0;word-break:normal}
+    .pillar-hero,.pillar-hero *{word-break:normal}
     .pillars{position:absolute;z-index:2;inset:0;display:flex}
     .pillar{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;color:#fff;
       border-left:1px solid rgba(255,255,255,.14);transition:flex .5s ease,background .5s ease;padding:0 10px;text-align:center}
@@ -67,12 +68,13 @@
     <nav class="menu" id="mainMenu" aria-label="main menu">
       <a href="about.html" onclick="closeMenu()">关于Quantrea-X</a>
       <a href="features.html" onclick="closeMenu()">功能</a>
+      <a href="replay.html" onclick="closeMenu()">回放</a>
       <a href="videos.html" onclick="closeMenu()">视频</a>
-      <a href="history.html" onclick="closeMenu()">发展历程与目标</a>
+      <a href="history.html" onclick="closeMenu()">发展历程·目标</a>
       <a href="pricing.html" onclick="closeMenu()">价格</a>
       <a href="company.html" onclick="closeMenu()">公司简介</a>
       <a href="contact.html" onclick="closeMenu()">联系我们</a>
-      <div class="lang-switch"><a href="../index.html">KO</a><a href="../en/index.html">EN</a><a href="../ja/index.html">日本語</a><a href="index.html" class="active">中文</a></div>
+      <div class="lang-switch"><a href="../index.html">KO</a><a href="../en/index.html">EN</a><a href="index.html" class="active">中文</a><a href="../ja/index.html">日本語</a></div>
     </nav>
   </div>
 </header>
@@ -81,28 +83,31 @@
   <video id="pv1" autoplay muted loop playsinline poster="../assets/video/hero-index-poster.jpg"><source src="../assets/video/hero-index.mp4" type="video/mp4" /></video>
   <video id="pv2" class="off" muted loop playsinline preload="none"></video>
   <div class="pillar-brand">
-    <div class="k">QUANTREA-X · AI 交易平台</div>
+    <div class="k">QUANTREA-X · AI TRADING PLATFORM</div>
     <h1>洞察市场，构建策略，<br><em>让交易自动化。</em></h1>
     <p>股票、期货、期权、加密货币 — 一个系统全部覆盖。</p>
   </div>
   <nav class="pillars" aria-label="快速导航">
     <a class="pillar" href="company.html" data-video="../assets/video/hero-company.mp4" style="--poster:url(../assets/video/hero-company-poster.jpg)">
-      <span class="en">ABOUT</span><span class="ko">公司简介</span><span class="desc">GHVIA概况与经营理念</span><span class="go">了解详情 →</span>
+      <span class="en">ABOUT</span><span class="ko">公司简介</span><span class="desc">GHVIA的业务与经营理念</span><span class="go">了解详情 →</span>
     </a>
     <a class="pillar" href="about.html" data-video="../assets/video/hero-about.mp4" style="--poster:url(../assets/video/hero-about-poster.jpg)">
-      <span class="en">QUANTREA-X</span><span class="ko">关于Quantrea-X</span><span class="desc">股票·期货·期权·加密货币一个程序覆盖，用语言描述即可构建的AI自动交易</span><span class="go">了解详情 →</span>
+      <span class="en">QUANTREA-X</span><span class="ko">Quantrea-X</span><span class="desc">股票·期货·期权·加密货币一个程序覆盖，用语言描述即可构建的AI自动交易</span><span class="go">了解详情 →</span>
+    </a>
+    <a class="pillar" href="replay.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/replay/05_replay.jpg)">
+      <span class="en">REPLAY</span><span class="ko">回放 · 策略研究</span><span class="desc">重播过去的行情，验证并练习你的策略</span><span class="go">了解详情 →</span>
     </a>
     <a class="pillar" href="features.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/video/hero-features-poster.jpg)">
-      <span class="en">FEATURES</span><span class="ko">核心功能</span><span class="desc">策略构建器·交易线·预测K线·AI机器人</span><span class="go">了解详情 →</span>
+      <span class="en">FEATURES</span><span class="ko">核心功能</span><span class="desc">策略构建器 · 交易线 · 预测K线 · AI机器人</span><span class="go">了解详情 →</span>
     </a>
     <a class="pillar" href="videos.html" data-video="../assets/video/hero-videos.mp4" style="--poster:url(../assets/video/hero-videos-poster.jpg)">
-      <span class="en">VIDEOS</span><span class="ko">视频</span><span class="desc">功能介绍视频 + 实盘交易画面</span><span class="go">了解详情 →</span>
+      <span class="en">VIDEOS</span><span class="ko">视频</span><span class="desc">功能介绍与实盘交易画面</span><span class="go">了解详情 →</span>
     </a>
     <a class="pillar" href="pricing.html" data-video="../assets/video/hero-pricing.mp4" style="--poster:url(../assets/video/hero-pricing-poster.jpg)">
-      <span class="en">PRICING</span><span class="ko">价格</span><span class="desc">个人订阅套餐·机构授权</span><span class="go">了解详情 →</span>
+      <span class="en">PRICING</span><span class="ko">价格</span><span class="desc">个人订阅 · 机构授权</span><span class="go">了解详情 →</span>
     </a>
     <a class="pillar" href="contact.html" data-video="../assets/video/hero-contact.mp4" style="--poster:url(../assets/video/hero-contact-poster.jpg)">
-      <span class="en">CONTACT</span><span class="ko">联系我们</span><span class="desc">申请咨询·意见反馈</span><span class="go">了解详情 →</span>
+      <span class="en">CONTACT</span><span class="ko">联系我们</span><span class="desc">申请咨询 · 意见反馈</span><span class="go">了解详情 →</span>
     </a>
   </nav>
   <div class="pillar-cta">
@@ -110,21 +115,38 @@
   </div>
 </section>
 
+<section class="section" style="text-align:center">
+  <div class="container">
+    <p class="section-desc" style="max-width:760px;margin-left:auto;margin-right:auto">在一个系统中管理股票、期货、加密货币等多种金融资产，从简单的条件式自动交易，到由AI分析市场与数据并作出判断的自动交易，全部支持。</p>
+
+    <p class="highlight" style="margin-top:32px">Trade Smarter. Automate Everything.</p>
+    <p style="font-weight:700">Quantrea-X将你的交易带入新的维度。</p>
+
+    <div class="proof-clip" style="max-width:960px;margin:40px auto 0;text-align:left">
+      <img src="../assets/features/product-preview.jpg" alt="Quantrea-X策略构建器画面预览" loading="lazy" />
+      <div class="proof-caption">节点式策略构建器画面 — 只需连接条件即可完成策略。</div>
+    </div>
+  </div>
+</section>
+
+
+
 <footer>
   <div class="container">
     <div class="biz-info">
       <div><strong>GHVIA</strong> · 自动交易程序 Quantrea-X</div>
-      <div>公司 The Class Investment Co., Ltd. (GHVIA) · 代表 朴圭铉 · 营业执照号 243-88-02831</div>
-      <div>地址 大韩民国首尔特别市衿川区数字路9街46, 2层210号（E&amp;C Dream Tower 7）</div>
-      <div>电话 +82-2-522-1060 · 手机 +82-10-3270-6273 · 传真 +82-2-6944-8260 · parkfund@naver.com</div>
+      <div>商号 The Class Investment股份有限公司（GHVIA）· 代表 Park Gyuhyun · 营业执照号 243-88-02831</div>
+      <div>地址 韩国首尔特别市衿川区数码路9街46，2层210号（E&amp;C Dream Tower 7）</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
       <div>© 2026 GHVIA. All rights reserved.</div>
     </div>
-    <div class="meta">隐私政策 · 服务条款</div>
+    <div class="meta">隐私政策 · 使用条款</div>
   </div>
 </footer>
 
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
 <script src="../js/site.js"></script>
-
 <script>
 // 기둥에 마우스를 올리면 그 페이지 영상으로 천천히 바꾼다(그때만 받음). 폰(820px 이하)에서는 영상 대신 포스터 사진.
 (function(){
@@ -148,6 +170,7 @@
   document.querySelector('.pillars').addEventListener('mouseleave',function(){if(!mq.matches)show(home)});
 })();
 </script>
+
 
 </body>
 </html>
