@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>리플레이 · 전략 연구 | 퀀트라엑스</title>
+  <meta name="description" content="내 매매 아이디어를 전략으로 만들고, 지난 시세로 검증하고, 지나간 장을 다시 재생하며 연습하는 퀀트라엑스 리플레이.">
+  <link rel="canonical" href="https://ghvia.com/replay.html" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="assets/logo-ghvia.png" />
+  <meta name="theme-color" content="#6fafc7" />
+  <link rel="apple-touch-icon" href="assets/logo-ghvia.png" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-ghvia.png" alt="GHVIA" />
+      GHVIA
+    </a>
+    <button class="mobile-menu-toggle" onclick="toggleMenu()" aria-label="menu">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="main menu">
+      <a href="about.html" onclick="closeMenu()">퀀트라엑스란</a>
+      <a href="features.html" onclick="closeMenu()">기능</a>
+      <a href="replay.html" class="active" onclick="closeMenu()">리플레이</a>
+      <a href="videos.html" onclick="closeMenu()">영상</a>
+      <a href="history.html" onclick="closeMenu()">연혁·목표</a>
+      <a href="pricing.html" onclick="closeMenu()">가격</a>
+      <a href="company.html" onclick="closeMenu()">회사소개</a>
+      <a href="contact.html" onclick="closeMenu()">문의</a>
+      <div class="lang-switch"><a href="replay.html" class="active">KO</a></div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .rp-list{margin:10px 0 0;padding-left:18px;color:var(--muted)} .rp-list li{margin:6px 0} .rp-list b{color:#fff}
+  .rp-box{max-width:880px;margin:0 auto;padding:28px 32px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.02)}
+  .rp-box h3{margin-top:0} .rp-box ul{margin:0;padding-left:18px;color:var(--muted)} .rp-box li{margin:6px 0;word-break:keep-all}
+  .rp-note{max-width:880px;margin:28px auto 0;font-size:13px;color:var(--muted);line-height:1.7;word-break:keep-all}
+  .rp-cta{text-align:center;margin-top:36px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+<section class="page-hero">
+  <video autoplay muted loop playsinline poster="assets/video/hero-features-poster.jpg">
+    <source src="assets/video/hero-features.mp4" type="video/mp4" />
+  </video>
+  <div class="container">
+    <div class="kicker">QUANTREA-X REPLAY · 전략 연구</div>
+    <h1>내 매매 아이디어, 정말 통했을까?</h1>
+    <p>아이디어를 전략으로 만들고, 지난 시세로 검증하고, 지나간 장을 다시 재생하며 연습하는 PC 프로그램입니다.<br/>실제 주문을 넣지 않는 연구·연습용이라 증권사 계좌 연결 없이 바로 시작할 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="assets/replay/01_builder.jpg" alt="전략빌더 블록 편집 화면" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">전략빌더</span>
+        <h3>코딩 없이 블록으로, 또는 말로</h3>
+        <p class="quote">"이 자리에서 샀으면 됐을 텐데…"</p>
+        <p>이동평균, RSI, 거래량, 시간 조건 같은 블록을 이어 붙이면 매매 전략이 됩니다. 150가지가 넘는 블록으로 진입·청산·손절 조건을 자유롭게 조합할 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="assets/replay/02_ai_make.jpg" alt="말로 설명해 전략 만들기 화면" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">AI로 만들기</span>
+        <h3>말로 설명하면 전략으로</h3>
+        <p>"5분봉에서 20이평 위에 있을 때 RSI 30 아래로 떨어지면 사고, 1% 오르거나 0.5% 내리면 정리"처럼 쓰면 AI가 블록 전략으로 바꿔 줍니다. 만들어진 전략은 그림으로 보이니 그대로 고쳐 쓸 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="feature-row num-card">
+      <div class="feature-media"><img src="assets/replay/03_bt_result.jpg" alt="백테스트 결과 화면" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">백테스트</span>
+        <h3>지난 시세로 바로 확인</h3>
+        <p class="quote">"내 아이디어, 정말 통했을까?"</p>
+        <p>만든 전략을 과거 시세에 넣어 보면 최대 낙폭, 매매 횟수, 매매 하나하나의 기록이 바로 나옵니다. 어디서 사고 어디서 팔았는지 차트에 표시되어 잘된 매매와 잘못된 매매를 눈으로 비교할 수 있고, 기간을 나눠 돌려 보면 특정 시기에만 맞았던 전략인지도 확인할 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="feature-row reverse num-card">
+      <div class="feature-media"><img src="assets/replay/05_replay.jpg" alt="과거 리플레이 재생 화면" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">리플레이</span>
+        <h3>지나간 장을 다시 재생</h3>
+        <p class="quote">"실제 돈을 넣기 전에 충분히 연습하고 싶다면"</p>
+        <p>지나간 장을 1배부터 1800배까지 원하는 속도로 다시 재생하며 봉이 하나씩 자라는 모습을 봅니다.</p><ul class="rp-list"><li><b>전략 걸고 재생</b> — 내 전략이 그 순간 어떤 판단으로 사고파는지 따라가며 봅니다.</li><li><b>직접 연습 매매</b> — 매수·매도·청산 버튼으로 가상 매매를 하고, 끝나면 성적표로 돌아봅니다.</li><li><b>백테스트와 비교</b> — 같은 기간 리플레이 결과와 백테스트 결과를 나란히 비교합니다.</li></ul>
+      </div>
+    </div>
+    <div class="feature-row">
+      <div class="feature-media"><img src="assets/replay/06_split.jpg" alt="여러 차트 나눠보기 화면" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">나눠보기</span>
+        <h3>큰 흐름과 작은 흐름을 함께</h3>
+        <p>1분·5분·30분봉 등 최대 6개 차트를 동시에 재생할 수 있어, 큰 흐름과 작은 흐름을 함께 보며 연습할 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-media"><img src="assets/replay/07_lines.jpg" alt="차트 매매선 화면" loading="lazy" /></div>
+      <div class="feature-body">
+        <span class="badge">매매선</span>
+        <h3>차트에 선을 긋고 알림 받기</h3>
+        <p>진입선·손절선·익절선을 차트에 그어 두면 가격이 닿을 때 알려 줍니다. 리플레이에서도 같은 매매선이 동작해, 내가 그은 자리가 맞았는지 재생하며 확인할 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="rp-box">
+      <h3>어떤 시세로 연구하나요?</h3>
+      <ul>
+        <li><b>코인(비트코인 등)</b> — 프로그램에서 바로 과거 시세를 받아 연구할 수 있습니다.</li>
+        <li><b>선물·주식</b> — 가지고 계신 시세 데이터(증권사 HTS에서 받은 엑셀 등)를 넣어 연구합니다. 기본 제공 범위는 출시 때 안내드립니다.</li>
+      </ul>
+      <h3 style="margin-top:24px">이런 분께 권합니다</h3>
+      <ul>
+        <li>감으로 하던 매매에 기준을 세우고 싶은 분</li>
+        <li>생각해 둔 매매법이 정말 통하는지 숫자로 확인하고 싶은 분</li>
+        <li>실제 돈을 넣기 전에 지나간 장으로 충분히 연습하고 싶은 분</li>
+        <li>코딩은 모르지만 나만의 전략을 만들어 보고 싶은 분</li>
+      </ul>
+    </div>
+    <div class="rp-cta">
+      <a class="btn btn-primary" href="contact.html">출시 알림·문의하기</a>
+      <a class="btn" href="videos.html">사용법 영상 보기</a>
+    </div>
+    <p class="rp-note">퀀트라엑스 리플레이는 매매 규칙을 만들고 검증·연습하는 도구이며, 투자 자문·종목 추천 서비스가 아닙니다. 백테스트와 리플레이 결과는 과거 시세로 계산한 예시이며 미래 수익을 뜻하지 않습니다. 모든 매매 판단과 결과는 이용자 본인에게 있고, 투자에는 원금 손실 가능성이 있습니다. AI 기능에는 월 사용 한도가 있습니다. 가격과 출시 일정은 정해지는 대로 이 페이지에서 안내드립니다.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="biz-info">
+      <div><strong>지비아(GHVIA)</strong> · 자동매매 프로그램 퀀트라엑스(Quantrea-X)</div>
+      <div>상호 주식회사 더클래스인베스트먼트(지비아) · 대표 박규현 · 사업자등록번호 243-88-02831</div>
+      <div>주소 서울특별시 금천구 디지털로9길 46, 2층 210호(이앤씨드림타워7차)</div>
+      <div>TEL 02-522-1060 · HP 010-3270-6273 · FAX 02-6944-8260 · parkfund@naver.com</div>
+      <div>© 2026 GHVIA. All rights reserved.</div>
+    </div>
+    <div class="meta">개인정보 처리방침 · 이용약관</div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+<script src="js/site.js"></script>
+
+</body>
+</html>

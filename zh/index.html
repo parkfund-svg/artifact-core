@@ -17,6 +17,42 @@
   <meta name="theme-color" content="#6fafc7" />
   <link rel="apple-touch-icon" href="../assets/logo-ghvia.png" />
   <link rel="stylesheet" href="../css/site.css" />
+  <style>
+    .pillar-hero{position:relative;height:calc(100vh - 64px);min-height:560px;overflow:hidden;background:#000}
+    .pillar-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .8s ease}
+    .pillar-hero video.off{opacity:0}
+    .pillar-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,26,.55),rgba(3,10,26,.25) 40%,rgba(3,10,26,.7));pointer-events:none}
+    .pillar-brand{position:absolute;z-index:2;top:7%;left:6%;max-width:640px;text-shadow:0 2px 12px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.9)}
+    .pillar-hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 60% 45% at 18% 22%,rgba(3,10,26,.7),transparent 70%);pointer-events:none}
+    .pillar-brand .k{letter-spacing:.2em;font-size:13px;color:var(--muted)}
+    .pillar-brand h1{margin:10px 0 6px;font-size:clamp(28px,3.4vw,46px);line-height:1.2}
+    .pillar-brand h1 em{font-style:normal;color:var(--accent)}
+    .pillar-brand p{margin:0;color:#cfd6e0;word-break:keep-all}
+    .pillar-hero,.pillar-hero *{word-break:keep-all}
+    .pillars{position:absolute;z-index:2;inset:0;display:flex}
+    .pillar{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;color:#fff;
+      border-left:1px solid rgba(255,255,255,.14);transition:flex .5s ease,background .5s ease;padding:0 10px;text-align:center}
+    .pillar:first-child{border-left:0}
+    .pillar .en{font-weight:800;font-size:clamp(16px,2.1vw,36px);letter-spacing:.03em;transition:color .3s;white-space:nowrap}
+    .pillar .ko{font-size:14px;color:#dfe5ee}
+    .pillar .desc{max-width:260px;font-size:13px;color:#cfd6e0;opacity:0;max-height:0;overflow:hidden;transition:opacity .4s,max-height .4s}
+    .pillar .go{margin-top:8px;font-size:13px;color:var(--accent);opacity:0;transition:opacity .4s}
+    .pillar:hover,.pillar:focus-visible{flex:1.8;background:linear-gradient(180deg,transparent,rgba(0,0,0,.35));color:#fff}
+    .pillar:hover .en,.pillar:focus-visible .en{color:var(--accent)}
+    .pillar:hover .desc,.pillar:hover .go,.pillar:focus-visible .desc,.pillar:focus-visible .go{opacity:1;max-height:120px}
+    .pillar-cta{position:absolute;z-index:3;left:50%;bottom:6%;transform:translateX(-50%);display:flex;gap:10px}
+    @media (max-width:820px){
+      .pillar-hero{height:auto;min-height:0}
+      .pillar-hero video{display:none}
+      .pillar-hero::after{display:none}
+      .pillar-brand{position:relative;top:auto;left:auto;padding:36px 24px 16px}
+      .pillars{position:relative;flex-direction:column}
+      .pillar{border-left:0;border-top:1px solid var(--border);padding:22px 24px;flex-direction:row;justify-content:space-between;
+        background-size:cover;background-position:center}
+      .pillar .en{font-size:22px}.pillar .desc,.pillar .go{display:none}
+      .pillar-cta{position:relative;left:auto;bottom:auto;transform:none;padding:20px 24px 32px}
+    }
+  </style>
 </head>
 
 <body>
@@ -41,77 +77,36 @@
   </div>
 </header>
 
-<section class="page-hero hero-tall align-center">
-  <video autoplay muted loop playsinline poster="../assets/video/hero-index-poster.jpg">
-    <source src="../assets/video/hero-index.mp4" type="video/mp4" />
-  </video>
-  <div class="container">
-    <div class="kicker">AI自动交易系统</div>
-    <h1>摒弃情绪的<br>AI自动交易，Quantrea-X</h1>
-    <p>用自然语言描述策略，AI会将其组装为节点图，通过自动回测验证后，即使不盯盘也能无人值守自动执行。国内外期货、期权、股票、加密货币，一个程序全部覆盖。</p>
-    <div class="hero-actions">
-      <a href="contact.html" class="btn btn-primary">申请咨询</a>
-      <a href="about.html" class="btn">了解Quantrea-X详情</a>
-    </div>
+<section class="pillar-hero">
+  <video id="pv1" autoplay muted loop playsinline poster="../assets/video/hero-index-poster.jpg"><source src="../assets/video/hero-index.mp4" type="video/mp4" /></video>
+  <video id="pv2" class="off" muted loop playsinline preload="none"></video>
+  <div class="pillar-brand">
+    <div class="k">QUANTREA-X · AI 交易平台</div>
+    <h1>洞察市场，构建策略，<br><em>让交易自动化。</em></h1>
+    <p>股票、期货、期权、加密货币 — 一个系统全部覆盖。</p>
   </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section-kicker">EXPLORE</div>
-    <h2>您想了解哪方面？</h2>
-    <p class="section-desc">我们按类别整理了详细内容，请直接前往您感兴趣的部分。</p>
-
-    <div class="grid cols-3">
-      <a href="about.html" class="nav-card">
-        <img class="nav-card-bg" src="../assets/video/hero-about-poster.jpg" alt="" />
-        <span class="arrow">→</span>
-        <div class="nav-card-body">
-          <h3>关于Quantrea-X</h3>
-          <p>设计·验证·执行三步流程</p>
-        </div>
-      </a>
-      <a href="features.html" class="nav-card">
-        <img class="nav-card-bg" src="../assets/video/hero-features-poster.jpg" alt="" />
-        <span class="arrow">→</span>
-        <div class="nav-card-body">
-          <h3>核心功能</h3>
-          <p>策略构建器·交易线·预测K线·AI机器人</p>
-        </div>
-      </a>
-      <a href="videos.html" class="nav-card">
-        <img class="nav-card-bg" src="../assets/video/hero-videos-poster.jpg" alt="" />
-        <span class="arrow">→</span>
-        <div class="nav-card-body">
-          <h3>观看视频</h3>
-          <p>功能介绍视频 + 实盘交易画面</p>
-        </div>
-      </a>
-      <a href="history.html" class="nav-card">
-        <img class="nav-card-bg" src="../assets/video/hero-history-poster.jpg" alt="" />
-        <span class="arrow">→</span>
-        <div class="nav-card-body">
-          <h3>发展历程与目标</h3>
-          <p>每周基于实盘数据持续改进</p>
-        </div>
-      </a>
-      <a href="pricing.html" class="nav-card">
-        <img class="nav-card-bg" src="../assets/video/hero-pricing-poster.jpg" alt="" />
-        <span class="arrow">→</span>
-        <div class="nav-card-body">
-          <h3>价格</h3>
-          <p>个人订阅套餐·机构授权</p>
-        </div>
-      </a>
-      <a href="company.html" class="nav-card">
-        <img class="nav-card-bg" src="../assets/video/hero-company-poster.jpg" alt="" />
-        <span class="arrow">→</span>
-        <div class="nav-card-body">
-          <h3>公司简介</h3>
-          <p>GHVIA概况与经营理念</p>
-        </div>
-      </a>
-    </div>
+  <nav class="pillars" aria-label="快速导航">
+    <a class="pillar" href="company.html" data-video="../assets/video/hero-company.mp4" style="--poster:url(../assets/video/hero-company-poster.jpg)">
+      <span class="en">ABOUT</span><span class="ko">公司简介</span><span class="desc">GHVIA概况与经营理念</span><span class="go">了解详情 →</span>
+    </a>
+    <a class="pillar" href="about.html" data-video="../assets/video/hero-about.mp4" style="--poster:url(../assets/video/hero-about-poster.jpg)">
+      <span class="en">QUANTREA-X</span><span class="ko">关于Quantrea-X</span><span class="desc">股票·期货·期权·加密货币一个程序覆盖，用语言描述即可构建的AI自动交易</span><span class="go">了解详情 →</span>
+    </a>
+    <a class="pillar" href="features.html" data-video="../assets/video/hero-features.mp4" style="--poster:url(../assets/video/hero-features-poster.jpg)">
+      <span class="en">FEATURES</span><span class="ko">核心功能</span><span class="desc">策略构建器·交易线·预测K线·AI机器人</span><span class="go">了解详情 →</span>
+    </a>
+    <a class="pillar" href="videos.html" data-video="../assets/video/hero-videos.mp4" style="--poster:url(../assets/video/hero-videos-poster.jpg)">
+      <span class="en">VIDEOS</span><span class="ko">视频</span><span class="desc">功能介绍视频 + 实盘交易画面</span><span class="go">了解详情 →</span>
+    </a>
+    <a class="pillar" href="pricing.html" data-video="../assets/video/hero-pricing.mp4" style="--poster:url(../assets/video/hero-pricing-poster.jpg)">
+      <span class="en">PRICING</span><span class="ko">价格</span><span class="desc">个人订阅套餐·机构授权</span><span class="go">了解详情 →</span>
+    </a>
+    <a class="pillar" href="contact.html" data-video="../assets/video/hero-contact.mp4" style="--poster:url(../assets/video/hero-contact-poster.jpg)">
+      <span class="en">CONTACT</span><span class="ko">联系我们</span><span class="desc">申请咨询·意见反馈</span><span class="go">了解详情 →</span>
+    </a>
+  </nav>
+  <div class="pillar-cta">
+    <a href="contact.html" class="btn btn-primary">申请咨询</a>
   </div>
 </section>
 
@@ -129,6 +124,30 @@
 </footer>
 
 <script src="../js/site.js"></script>
+
+<script>
+// 기둥에 마우스를 올리면 그 페이지 영상으로 천천히 바꾼다(그때만 받음). 폰(820px 이하)에서는 영상 대신 포스터 사진.
+(function(){
+  var a=document.getElementById('pv1'),b=document.getElementById('pv2'),cur=a,home='../assets/video/hero-index.mp4',t;
+  function show(src){
+    clearTimeout(t);
+    t=setTimeout(function(){
+      var curSrc=cur.currentSrc||cur.src||'';
+      if(curSrc.indexOf(src)>=0)return;
+      var next=cur===a?b:a;
+      next.src=src;next.load();
+      next.oncanplay=function(){next.oncanplay=null;next.play();next.classList.remove('off');cur.classList.add('off');cur=next;};
+    },180);
+  }
+  var mq=window.matchMedia('(max-width:820px)');
+  document.querySelectorAll('.pillar').forEach(function(p){
+    if(mq.matches){p.style.backgroundImage='linear-gradient(90deg,rgba(3,10,26,.85),rgba(3,10,26,.45)),'+p.style.getPropertyValue('--poster');return;}
+    p.addEventListener('mouseenter',function(){show(p.dataset.video)});
+    p.addEventListener('focus',function(){show(p.dataset.video)});
+  });
+  document.querySelector('.pillars').addEventListener('mouseleave',function(){if(!mq.matches)show(home)});
+})();
+</script>
 
 </body>
 </html>
